@@ -1,16 +1,13 @@
 <!doctype html>
 <html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ClawDeck · จัดทีมผู้ช่วย AI ให้ทำงานร่วมกับคุณ</title><meta name="description" content="สร้างผู้ช่วย AI ตามบทบาท แยกพื้นที่ตามโปรเจกต์ คุย มอบหมาย และตรวจผลงานในที่เดียวกับ ClawDeck เริ่มทดลองบน Mac ก่อน">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#153d35;font:17px/1.7 system-ui,sans-serif}header,main,footer{max-width:980px;margin:auto;padding:22px clamp(18px,4vw,56px)}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #b9c8bb}header strong{font-size:24px}a{color:#174f41}h1{font-size:clamp(34px,5.7vw,64px);line-height:1.18;letter-spacing:-.035em;max-width:800px;margin:32px 0 20px}h2{font-size:28px;line-height:1.35}p{max-width:720px}.links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.button,button{display:inline-block;border:1px solid #175344;border-radius:6px;padding:10px 19px;font:inherit;background:#175344;color:white;text-decoration:none;cursor:pointer}.outline{background:transparent;color:#175344}video{display:block;width:100%;margin:25px 0 10px;max-height:64vh;background:#152d28;border-radius:8px}section{border-top:1px solid #b9c8bb;margin:38px 0 0;padding-top:12px}label{display:block;margin:14px 0}input,textarea,select{width:100%;background:white;border:1px solid #748f82;color:#183e34;border-radius:5px;font:inherit;padding:8px}textarea{min-height:90px}form{max-width:660px}#result{margin-top:20px}small{display:block;color:#405c50}footer{font-size:14px}button:focus-visible,a:focus-visible{outline:3px solid #d88411;outline-offset:3px}
-</style></head><body>
-<header><strong>ClawDeck</strong><a href="#pilot">สนใจทดลองใช้</a></header>
-<main>
-<p>พื้นที่ทำงานร่วมกันของคนและ AI Agent · Preview</p>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a><header><a class="brand" href="#main">ClawDeck<span>Preview</span></a><nav aria-label="เมนูหลัก"><a href="#workflow">การทำงาน</a><a href="#examples">ตัวอย่าง</a><a href="#credits">thClaws</a><a class="nav-cta" href="#pilot">สนใจทดลองใช้</a></nav></header>
+<main id="main"><div class="hero"><div class="hero-copy">
 <h1>จัดทีมผู้ช่วย AI<br>ให้ทำงานร่วมกับคุณ</h1>
 <p>สร้างผู้ช่วยตามบทบาท แยกพื้นที่ตามโปรเจกต์ คุย มอบหมาย และตรวจผลงานในที่เดียว ตั้งแต่งานแรกจนถึงฉบับที่คุณอนุมัติ</p>
-<p>ClawDeck ช่วยให้คุณจัดการผู้ช่วย AI หลายตัวได้ผ่านหน้าจอเดียว เหมาะทั้งกับคนที่มีผู้ช่วยหลายบทบาท และทีมที่ต้องร่าง ตรวจแก้ และเตรียมผลงานก่อนนำไปใช้</p>
+<p class="hero-credit">ทำงานด้วย <a href="https://thclaws.ai/">thClaws</a> ระบบ Agent แบบโอเพนซอร์ส<br>พร้อมพื้นที่จัดการงานและตรวจรับผลงานจาก ClawDeck</p>
 <div class="links"><a class="button" href="#demo">ดูการทำงานจริง</a><a href="#examples">เลือกตัวอย่างที่อยากลอง</a></div>
-<small>เริ่มทดลองบน Mac ก่อน ส่วน Windows จะตามมา ขณะนี้ยังไม่ได้ทดสอบบน Windows</small>
+<small>เริ่มทดลองบน Mac ก่อน ส่วน Windows จะตามมา ขณะนี้ยังไม่ได้ทดสอบบน Windows</small></div><figure class="product-shot"><a href="demo/release.png" aria-label="เปิดภาพหน้าจอการ์ดอนุมัติขนาดเต็ม"><img src="demo/release.png" alt="หน้าจอ ClawDeck แสดงการ์ดงานและหลักฐานอนุมัติไฟล์ v1" width="1280" height="900"></a><figcaption>จากงานที่มอบหมาย สู่ผลงานที่คุณตรวจรับได้<span>ภาพหน้าจอจริง · ข้อมูลตัวอย่าง</span></figcaption></figure></div>
 <section><h2>มีผู้ช่วยหลายตัว ก็จัดงานให้ต่อกันได้</h2>
 <ul>
 <li><strong>จัดผู้ช่วยให้เหมาะกับงาน</strong> ตั้งบทบาท บุคลิก คำสั่ง และบริบทของโปรเจกต์ พร้อมเลือกโมเดลตามระบบที่เชื่อมต่อ</li>
@@ -18,13 +15,13 @@
 <li><strong>คุยแล้วมอบหมายต่อ</strong> เริ่มจากแชตกับผู้ช่วย เปิดห้องร่วมกัน และติดตามงานบนบอร์ด</li>
 <li><strong>ตรวจแก้ก่อนใช้งานจริง</strong> อ่านผลงาน ส่งแก้ และอนุมัติ โดยย้อนดูไฟล์และประวัติการตรวจรับได้</li>
 </ul></section>
-<section><h2>เริ่มจากผู้ช่วย แล้วขยับสู่งานทั้งโปรเจกต์</h2>
+<section id="workflow"><h2>เริ่มจากผู้ช่วย<br>แล้วขยับสู่งานทั้งโปรเจกต์</h2>
 <p><strong>Bots — คุยกับผู้ช่วยของคุณ</strong><br>สร้างหรือเลือกบอตตามบทบาท เตรียมบริบท แล้วเริ่มงานจากบทสนทนา</p>
 <p><strong>Rooms — รวมคนและผู้ช่วยไว้กับเรื่องเดียวกัน</strong><br>เลือกผู้ร่วมงานและบอตเข้าห้องของโปรเจกต์ เพื่อร่าง ตรวจ และคุยเรื่องงานต่อกัน</p>
 <p><strong>Board &amp; Library — ตามงานจนถึงฉบับที่อนุมัติ</strong><br>ดูงานที่กำลังทำ งานรอตรวจ และผลงานแต่ละเวอร์ชัน พร้อมหลักฐานการอนุมัติ</p></section>
 <section id="demo"><h2>ดูตัวอย่าง: ตรวจงานแล้วหยิบฉบับที่อนุมัติได้ถูกต้อง</h2>
 <p>เมื่อทีมอนุมัติภาพ v1 แล้วมี v2 ตามมา ClawDeck ยังเปิดกลับไปยังไฟล์ v1 พร้อมผล QA และหลักฐานการอนุมัติได้ คุณจึงรู้ว่าฉบับไหนผ่านการตรวจแล้วก่อนนำไปส่งต่อ</p>
-<video controls playsinline preload="metadata" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck"><source src="demo.mp4" type="video/mp4"></video>
+<video poster="demo/release.png" controls playsinline preload="metadata" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck"><source src="demo.mp4" type="video/mp4"></video>
 <small>ภาพและผล QA ในคลิปเป็นข้อมูลตัวอย่าง ขั้นตอนอนุมัติ ปล่อยบน Board และดาวน์โหลดฉบับที่อนุมัติทำผ่านหน้าจอจริง การส่งไฟล์ให้ลูกค้าเป็นขั้นตอนต่อจากนี้</small></section>
 <section id="examples"><h2>เลือกเริ่มจากงานที่คุณอยากให้ AI ช่วย</h2>
 <ul>
@@ -37,10 +34,9 @@
 <section><h2>ทำไมถึงมี ClawDeck</h2>
 <p>เมื่อมีผู้ช่วย AI หลายตัวในหลายโปรเจกต์ งานไม่ได้จบแค่ถามแล้วได้คำตอบ คุณยังต้องจัดบริบท มอบหมาย ตามงาน ตรวจแก้ และเลือกผลงานที่จะใช้จริง</p>
 <p>ClawDeck พัฒนาขึ้นเพื่อรวมการจัดการเหล่านี้ไว้ในหน้าจอเดียว ลดภาระการสลับเครื่องมือและจัดการระบบเบื้องหลัง ให้คุณโฟกัสกับงานและตัดสินใจจากผลงานที่เห็น</p></section>
-<section><h2>ทำงานร่วมกับระบบ Agent ที่คุณใช้</h2>
-<p><strong>thClaws</strong><br>ระบบรัน Agent ที่ ClawDeck เชื่อมต่อเพื่อจัดการพื้นที่ บอต และการสั่งงาน โดย ClawDeck เพิ่มหน้าจอสำหรับจัดโปรเจกต์ ติดตามงาน และตรวจรับผลงาน</p>
+<section id="credits" class="credits"><h2>ขับเคลื่อนด้วย thClaws<br>ต่อยอดด้วยความขอบคุณ</h2><p>ClawDeck เชื่อมต่อกับ <a href="https://thclaws.ai/">thClaws</a> เพื่อรัน Agent จัดการบอต และสั่งงาน ความสามารถของ Agent ในเส้นทางนี้มาจากระบบที่ทีม thClaws และผู้ร่วมพัฒนาโอเพนซอร์สสร้างไว้</p><p>ClawDeck เพิ่มพื้นที่จัดโปรเจกต์ บทสนทนา บอร์ดงาน และการตรวจรับผลงาน ขอบคุณทีม thClaws และผู้ร่วมพัฒนาทุกคนที่สร้างรากฐานให้เราต่อยอดได้</p><div class="links"><a href="https://thclaws.ai/">รู้จัก thClaws ↗</a><a href="https://github.com/thClaws/thClaws">ซอร์สและผู้ร่วมพัฒนาบน GitHub ↗</a></div>
 <p><strong>การเชื่อมต่อ Hermes — experimental stage</strong><br>อยู่ระหว่างพัฒนาและทดลองการเชื่อมต่อ ขณะนี้ยังไม่มีตัวเลือกใน UI ให้ผู้ใช้เลือกทดลอง Hermes ข้อมูลส่วนนี้แสดงทิศทางการพัฒนา</p>
-<small>รายการนี้อธิบายการเชื่อมต่อทางเทคนิค ไม่ใช่การประกาศสถานะพันธมิตรทางธุรกิจ</small></section>
+</section>
 <section><h2>เริ่มบน Mac แล้วขยายต่อ</h2>
 <p>รุ่นทดลองเริ่มบน Mac ส่วน Windows จะตามมาและยังไม่ได้ทดสอบ เดโมการตรวจและอนุมัติไฟล์ใช้ข้อมูลตัวอย่าง จึงลองได้โดยยังไม่ต้องเชื่อมระบบ Agent</p>
 <p>สำหรับการรันชุดทดลองบนเครื่อง ต้องมี Python 3.10 ขึ้นไป หากใช้ Agent จริงผ่าน thClaws ต้องมี official 0.159.0 และ Ollama พร้อมโมเดล หรือ OpenCode Go ที่ตั้งค่าแล้ว การทดลอง Agent ผ่าน UI ในปัจจุบันใช้ thClaws</p></section>
@@ -49,5 +45,5 @@
 <a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">สนใจทดลองใช้</a>
 <small>ส่งความสนใจผ่าน GitHub Issue ซึ่งเป็นพื้นที่สาธารณะ ใช้โจทย์ตัวอย่างและไม่ใส่ข้อมูลส่วนตัวหรือไฟล์ลูกค้า</small></section>
 </main>
-<footer>ClawDeck Preview · <a href="https://github.com/BBM-Co-ORG/get-clawdeck">ติดตามโครงการและแจ้งปัญหาบน GitHub</a></footer>
+<footer><span>ClawDeck Preview</span><span>Agent runtime: <a href="https://thclaws.ai/">thClaws</a> · <a href="https://github.com/BBM-Co-ORG/get-clawdeck">ติดตามโครงการบน GitHub</a></span></footer>
 </body></html>
