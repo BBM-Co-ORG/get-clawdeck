@@ -1,17 +1,53 @@
-<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ClawDeck · ติดตามไฟล์ที่ทีมอนุมัติ</title>
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ClawDeck · จัดทีมผู้ช่วย AI ให้ทำงานร่วมกับคุณ</title><meta name="description" content="สร้างผู้ช่วย AI ตามบทบาท แยกพื้นที่ตามโปรเจกต์ คุย มอบหมาย และตรวจผลงานในที่เดียวกับ ClawDeck เริ่มทดลองบน Mac ก่อน">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#153d35;font:17px/1.7 system-ui,sans-serif}header,main,footer{max-width:980px;margin:auto;padding:22px clamp(18px,4vw,56px)}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #b9c8bb}header strong{font-size:24px}a{color:#174f41}h1{font-size:clamp(34px,5.7vw,64px);line-height:1.18;letter-spacing:-.035em;max-width:800px;margin:32px 0 20px}h2{font-size:28px;line-height:1.35}p{max-width:720px}.links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.button,button{display:inline-block;border:1px solid #175344;border-radius:6px;padding:10px 19px;font:inherit;background:#175344;color:white;text-decoration:none;cursor:pointer}.outline{background:transparent;color:#175344}video{display:block;width:100%;margin:25px 0 10px;max-height:64vh;background:#152d28;border-radius:8px}section{border-top:1px solid #b9c8bb;margin:38px 0 0;padding-top:12px}label{display:block;margin:14px 0}input,textarea,select{width:100%;background:white;border:1px solid #748f82;color:#183e34;border-radius:5px;font:inherit;padding:8px}textarea{min-height:90px}form{max-width:660px}#result{margin-top:20px}small{display:block;color:#405c50}footer{font-size:14px}button:focus-visible,a:focus-visible{outline:3px solid #d88411;outline-offset:3px}
-</style><header><strong>ClawDeck</strong><a href="#pilot">สนใจทดลองกับทีม</a></header><main><h1>ทีมอนุมัติ v1 แต่ตอนนี้มี v2 แล้ว คุณจะส่งไฟล์ไหน?</h1>
-<p>ClawDeck ให้ทีมทำงานกับ Agent บน Mac ตั้งแต่รับงานใน Board ส่งผลงานให้ตรวจใน Rooms จนถึงเปิดไฟล์ฉบับที่อนุมัติจาก Library แม้จะมีการส่งเวอร์ชันใหม่เข้ามาทีหลัง</p>
-<div class="links"><a class="button" href="#demo">ดูเดโม</a><a href="#examples">ดูตัวอย่างทั้ง 3 ชุด</a></div>
-<video id="demo" controls playsinline preload="metadata" aria-label="ตัวอย่างการตรวจและปล่อยไฟล์เวอร์ชันเดิม"><source src="demo.mp4" type="video/mp4"></video><small>เดโมใช้ข้อมูลตัวอย่าง ให้สังเกตเลขเวอร์ชันในผล QA และการ์ดส่งมอบ</small>
-<section><h2>เริ่มบน Mac</h2><p>แตก ZIP แล้วอ่าน README ในชุดทดลองเพื่อตรวจรุ่น Python และ runtime ที่ต้องเตรียม สำหรับพื้นที่ thClaws ต้องมี thClaws official 0.159.0 ใน Applications และตั้ง Ollama หรือ OpenCode Go ตามคู่มือ ส่วน Hermes ต้องมี Gateway และการผูกโปรไฟล์ของ workspace ก่อนใช้งาน</p></section>
-<section id="examples"><h2>ตัวอย่าง workspace</h2>
+</style></head><body>
+<header><strong>ClawDeck</strong><a href="#pilot">สนใจทดลองใช้</a></header>
+<main>
+<p>พื้นที่ทำงานร่วมกันของคนและ AI Agent · Preview</p>
+<h1>จัดทีมผู้ช่วย AI<br>ให้ทำงานร่วมกับคุณ</h1>
+<p>สร้างผู้ช่วยตามบทบาท แยกพื้นที่ตามโปรเจกต์ คุย มอบหมาย และตรวจผลงานในที่เดียว ตั้งแต่งานแรกจนถึงฉบับที่คุณอนุมัติ</p>
+<p>ClawDeck ช่วยให้คุณจัดการผู้ช่วย AI หลายตัวได้ผ่านหน้าจอเดียว เหมาะทั้งกับคนที่มีผู้ช่วยหลายบทบาท และทีมที่ต้องร่าง ตรวจแก้ และเตรียมผลงานก่อนนำไปใช้</p>
+<div class="links"><a class="button" href="#demo">ดูการทำงานจริง</a><a href="#examples">เลือกตัวอย่างที่อยากลอง</a></div>
+<small>เริ่มทดลองบน Mac ก่อน ส่วน Windows จะตามมา ขณะนี้ยังไม่ได้ทดสอบบน Windows</small>
+<section><h2>มีผู้ช่วยหลายตัว ก็จัดงานให้ต่อกันได้</h2>
 <ul>
-<li><strong>ตรวจและอนุมัติไฟล์ส่งลูกค้า</strong> ดูว่าผล QA และการอนุมัติยังอ้างถึง v1 แม้มี v2 ใน Library</li>
-<li><strong>ผู้ช่วยทำคอนเทนต์</strong> ตัวอย่างโปรไฟล์นักเขียน พร้อมบรีฟและ prompt สำหรับทดลองกับ thClaws</li>
-<li><strong>ทีมร่างและตรวจงาน</strong> ตัวอย่างผู้ร่างและผู้ตรวจสองบทบาท พร้อมคำสั่งสำหรับ Rooms</li>
-</ul><p><a href="workspace-catalog.json">ดูรายละเอียดและ prompt ของทั้งสามชุด</a> ตัวเลือกนำเข้าจากหน้า New Workspace อยู่ระหว่างพัฒนา</p></section>
-<section id="pilot"><h2>สนใจทดลองกับทีม</h2><p>บอกประเภทงานที่อยากลองและขั้นตอนตรวจรับที่ทีมใช้ในปัจจุบัน GitHub Issue เป็นพื้นที่สาธารณะ กรุณาใช้ข้อมูลตัวอย่างและไม่ใส่ข้อมูลติดต่อส่วนตัวหรือไฟล์ลูกค้า</p>
-<a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">แสดงความสนใจบน GitHub</a>
-</section></main></body></html>
+<li><strong>จัดผู้ช่วยให้เหมาะกับงาน</strong> ตั้งบทบาท บุคลิก คำสั่ง และบริบทของโปรเจกต์ พร้อมเลือกโมเดลตามระบบที่เชื่อมต่อ</li>
+<li><strong>แยกโปรเจกต์ให้ตามงานง่าย</strong> จัดบอต บทสนทนา และผลงานไว้ในพื้นที่ทำงานของแต่ละโครงการ</li>
+<li><strong>คุยแล้วมอบหมายต่อ</strong> เริ่มจากแชตกับผู้ช่วย เปิดห้องร่วมกัน และติดตามงานบนบอร์ด</li>
+<li><strong>ตรวจแก้ก่อนใช้งานจริง</strong> อ่านผลงาน ส่งแก้ และอนุมัติ โดยย้อนดูไฟล์และประวัติการตรวจรับได้</li>
+</ul></section>
+<section><h2>เริ่มจากผู้ช่วย แล้วขยับสู่งานทั้งโปรเจกต์</h2>
+<p><strong>Bots — คุยกับผู้ช่วยของคุณ</strong><br>สร้างหรือเลือกบอตตามบทบาท เตรียมบริบท แล้วเริ่มงานจากบทสนทนา</p>
+<p><strong>Rooms — รวมคนและผู้ช่วยไว้กับเรื่องเดียวกัน</strong><br>เลือกผู้ร่วมงานและบอตเข้าห้องของโปรเจกต์ เพื่อร่าง ตรวจ และคุยเรื่องงานต่อกัน</p>
+<p><strong>Board &amp; Library — ตามงานจนถึงฉบับที่อนุมัติ</strong><br>ดูงานที่กำลังทำ งานรอตรวจ และผลงานแต่ละเวอร์ชัน พร้อมหลักฐานการอนุมัติ</p></section>
+<section id="demo"><h2>ดูตัวอย่าง: ตรวจงานแล้วหยิบฉบับที่อนุมัติได้ถูกต้อง</h2>
+<p>เมื่อทีมอนุมัติภาพ v1 แล้วมี v2 ตามมา ClawDeck ยังเปิดกลับไปยังไฟล์ v1 พร้อมผล QA และหลักฐานการอนุมัติได้ คุณจึงรู้ว่าฉบับไหนผ่านการตรวจแล้วก่อนนำไปส่งต่อ</p>
+<video controls playsinline preload="metadata" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck"><source src="demo.mp4" type="video/mp4"></video>
+<small>ภาพและผล QA ในคลิปเป็นข้อมูลตัวอย่าง ขั้นตอนอนุมัติ ปล่อยบน Board และดาวน์โหลดฉบับที่อนุมัติทำผ่านหน้าจอจริง การส่งไฟล์ให้ลูกค้าเป็นขั้นตอนต่อจากนี้</small></section>
+<section id="examples"><h2>เลือกเริ่มจากงานที่คุณอยากให้ AI ช่วย</h2>
+<ul>
+<li><strong>ผู้ช่วยทำคอนเทนต์</strong> เริ่มจากนักเขียนที่มีบทบาทและบริบทพร้อม ลองส่งบรีฟและปรับร่างโพสต์</li>
+<li><strong>ทีมร่างและตรวจงาน</strong> ลองใช้ผู้ช่วยสองบทบาท ให้ตัวหนึ่งร่าง อีกตัวตรวจความถูกต้องก่อนนำไปใช้</li>
+<li><strong>ตรวจและอนุมัติไฟล์ส่งลูกค้า</strong> ลองตรวจผล QA และเลือกไฟล์ฉบับที่อนุมัติ แม้มีเวอร์ชันใหม่แล้ว</li>
+</ul>
+<p>ในรุ่นทดลองล่าสุด เลือก <strong>New Workspace → Start from an example</strong> แล้วนำเข้าเฉพาะบอตและบริบท หรือเลือกชุดเต็มพร้อมตัวอย่างงาน การสร้างชุดยังไม่เริ่มรัน Agent อัตโนมัติ</p>
+<p><a href="workspace-catalog.json">ดูรายละเอียดและคำสั่งตัวอย่างทั้งสามชุด</a></p></section>
+<section><h2>ทำไมถึงมี ClawDeck</h2>
+<p>เมื่อมีผู้ช่วย AI หลายตัวในหลายโปรเจกต์ งานไม่ได้จบแค่ถามแล้วได้คำตอบ คุณยังต้องจัดบริบท มอบหมาย ตามงาน ตรวจแก้ และเลือกผลงานที่จะใช้จริง</p>
+<p>ClawDeck พัฒนาขึ้นเพื่อรวมการจัดการเหล่านี้ไว้ในหน้าจอเดียว ลดภาระการสลับเครื่องมือและจัดการระบบเบื้องหลัง ให้คุณโฟกัสกับงานและตัดสินใจจากผลงานที่เห็น</p></section>
+<section><h2>ทำงานร่วมกับระบบ Agent ที่คุณใช้</h2>
+<p><strong>thClaws</strong><br>ระบบรัน Agent ที่ ClawDeck เชื่อมต่อเพื่อจัดการพื้นที่ บอต และการสั่งงาน โดย ClawDeck เพิ่มหน้าจอสำหรับจัดโปรเจกต์ ติดตามงาน และตรวจรับผลงาน</p>
+<p><strong>Hermes · Pilot</strong><br>เชื่อมกับ Hermes Gateway และโปรไฟล์ที่ตั้งค่าไว้แล้ว รองรับการแชตและงานข้อความตามขอบเขตของตัวเชื่อม ความสามารถยังต่างจากฝั่ง thClaws</p>
+<small>รายการนี้อธิบายการเชื่อมต่อทางเทคนิค ไม่ใช่การประกาศสถานะพันธมิตรทางธุรกิจ</small></section>
+<section><h2>เริ่มบน Mac แล้วขยายต่อ</h2>
+<p>รุ่นทดลองเริ่มบน Mac ส่วน Windows จะตามมาและยังไม่ได้ทดสอบ เดโมการตรวจและอนุมัติไฟล์ใช้ข้อมูลตัวอย่าง จึงลองได้โดยยังไม่ต้องเชื่อมระบบ Agent</p>
+<p>สำหรับการรันชุดทดลองบนเครื่อง ต้องมี Python 3.10 ขึ้นไป หากใช้ Agent จริงผ่าน thClaws ต้องมี official 0.159.0 และ Ollama พร้อมโมเดล หรือ OpenCode Go ที่ตั้งค่าแล้ว ส่วน Hermes Pilot ต้องเตรียม Gateway และผูกโปรไฟล์ของ workspace</p></section>
+<section id="pilot"><h2>ลองให้ทีมผู้ช่วย AI ช่วยงานของคุณ</h2>
+<p>อยากเริ่มจากผู้ช่วยคนเดียว หรือมีงานที่ต้องให้หลายบทบาทช่วยกัน? บอกประเภทงานและขั้นตอนที่ใช้อยู่ เพื่อร่วมทดลอง ClawDeck กับโจทย์จริงของคุณ</p>
+<a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">สนใจทดลองใช้</a>
+<small>ส่งความสนใจผ่าน GitHub Issue ซึ่งเป็นพื้นที่สาธารณะ ใช้โจทย์ตัวอย่างและไม่ใส่ข้อมูลส่วนตัวหรือไฟล์ลูกค้า</small></section>
+</main>
+<footer>ClawDeck Preview · <a href="https://github.com/BBM-Co-ORG/get-clawdeck">ติดตามโครงการและแจ้งปัญหาบน GitHub</a></footer>
+</body></html>
