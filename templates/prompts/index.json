@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "draft-content",
+      "title": "ร่างคอนเทนต์จากบรีฟ",
+      "file": "draft-content.md"
+    },
+    {
+      "id": "review-draft",
+      "title": "ตรวจร่างเทียบกับบรีฟ",
+      "file": "review-draft.md"
+    },
+    {
+      "id": "plan-work",
+      "title": "แตกบรีฟเป็นแผนงานให้ทีม",
+      "file": "plan-work.md"
+    }
+  ]
+}

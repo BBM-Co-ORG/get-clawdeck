@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "title": "ClawDeck Templates",
+  "collections": [
+    {
+      "id": "workspaces",
+      "title": "Workspace templates",
+      "index": "workspaces/index.json",
+      "readme": "workspaces/README.md"
+    },
+    {
+      "id": "prompts",
+      "title": "Prompt templates",
+      "index": "prompts/index.json",
+      "readme": "prompts/README.md"
+    }
+  ]
+}
