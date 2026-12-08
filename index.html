@@ -1,49 +1,174 @@
 <!doctype html>
-<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ClawDeck · จัดทีมผู้ช่วย AI ให้ทำงานร่วมกับคุณ</title><meta name="description" content="สร้างผู้ช่วย AI ตามบทบาท แยกพื้นที่ตามโปรเจกต์ คุย มอบหมาย และตรวจผลงานในที่เดียวกับ ClawDeck เริ่มทดลองบน Mac ก่อน">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
-<a class="skip" href="#main">ข้ามไปเนื้อหา</a><header><a class="brand" href="#main">ClawDeck<span>Preview</span></a><nav aria-label="เมนูหลัก"><a href="#workflow">การทำงาน</a><a href="#examples">ตัวอย่าง</a><a href="#credits">thClaws</a><a class="nav-cta" href="#pilot">สนใจทดลองใช้</a></nav></header>
-<main id="main"><div class="hero"><div class="hero-copy">
-<h1>จัดทีมผู้ช่วย AI<br>ให้ทำงานร่วมกับคุณ</h1>
-<p>สร้างผู้ช่วยตามบทบาท แยกพื้นที่ตามโปรเจกต์ คุย มอบหมาย และตรวจผลงานในที่เดียว ตั้งแต่งานแรกจนถึงฉบับที่คุณอนุมัติ</p>
-<p class="hero-credit">ทำงานด้วย <a href="https://thclaws.ai/">thClaws</a> ระบบ Agent แบบโอเพนซอร์ส<br>พร้อมพื้นที่จัดการงานและตรวจรับผลงานจาก ClawDeck</p>
-<div class="links"><a class="button" href="#demo">ดูการทำงานจริง</a><a href="#examples">เลือกตัวอย่างที่อยากลอง</a></div>
-<small>เริ่มทดลองบน Mac ก่อน ส่วน Windows จะตามมา ขณะนี้ยังไม่ได้ทดสอบบน Windows</small></div><figure class="product-shot"><a href="demo/release.png" aria-label="เปิดภาพหน้าจอการ์ดอนุมัติขนาดเต็ม"><img src="demo/release.png" alt="หน้าจอ ClawDeck แสดงการ์ดงานและหลักฐานอนุมัติไฟล์ v1" width="1280" height="900"></a><figcaption>จากงานที่มอบหมาย สู่ผลงานที่คุณตรวจรับได้<span>ภาพหน้าจอจริง · ข้อมูลตัวอย่าง</span></figcaption></figure></div>
-<section><h2>มีผู้ช่วยหลายตัว ก็จัดงานให้ต่อกันได้</h2>
-<ul>
-<li><strong>จัดผู้ช่วยให้เหมาะกับงาน</strong> ตั้งบทบาท บุคลิก คำสั่ง และบริบทของโปรเจกต์ พร้อมเลือกโมเดลตามระบบที่เชื่อมต่อ</li>
-<li><strong>แยกโปรเจกต์ให้ตามงานง่าย</strong> จัดบอต บทสนทนา และผลงานไว้ในพื้นที่ทำงานของแต่ละโครงการ</li>
-<li><strong>คุยแล้วมอบหมายต่อ</strong> เริ่มจากแชตกับผู้ช่วย เปิดห้องร่วมกัน และติดตามงานบนบอร์ด</li>
-<li><strong>ตรวจแก้ก่อนใช้งานจริง</strong> อ่านผลงาน ส่งแก้ และอนุมัติ โดยย้อนดูไฟล์และประวัติการตรวจรับได้</li>
-</ul></section>
-<section id="workflow"><h2>เริ่มจากผู้ช่วย<br>แล้วขยับสู่งานทั้งโปรเจกต์</h2>
-<p><strong>Bots — คุยกับผู้ช่วยของคุณ</strong><br>สร้างหรือเลือกบอตตามบทบาท เตรียมบริบท แล้วเริ่มงานจากบทสนทนา</p>
-<p><strong>Rooms — รวมคนและผู้ช่วยไว้กับเรื่องเดียวกัน</strong><br>เลือกผู้ร่วมงานและบอตเข้าห้องของโปรเจกต์ เพื่อร่าง ตรวจ และคุยเรื่องงานต่อกัน</p>
-<p><strong>Board &amp; Library — ตามงานจนถึงฉบับที่อนุมัติ</strong><br>ดูงานที่กำลังทำ งานรอตรวจ และผลงานแต่ละเวอร์ชัน พร้อมหลักฐานการอนุมัติ</p></section>
-<section id="demo"><h2>ดูตัวอย่าง: ตรวจงานแล้วหยิบฉบับที่อนุมัติได้ถูกต้อง</h2>
-<p>เมื่อทีมอนุมัติภาพ v1 แล้วมี v2 ตามมา ClawDeck ยังเปิดกลับไปยังไฟล์ v1 พร้อมผล QA และหลักฐานการอนุมัติได้ คุณจึงรู้ว่าฉบับไหนผ่านการตรวจแล้วก่อนนำไปส่งต่อ</p>
-<video poster="demo/release.png" controls playsinline preload="metadata" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck"><source src="demo.mp4" type="video/mp4"></video>
-<small>ภาพและผล QA ในคลิปเป็นข้อมูลตัวอย่าง ขั้นตอนอนุมัติ ปล่อยบน Board และดาวน์โหลดฉบับที่อนุมัติทำผ่านหน้าจอจริง การส่งไฟล์ให้ลูกค้าเป็นขั้นตอนต่อจากนี้</small></section>
-<section id="examples"><h2>เลือกเริ่มจากงานที่คุณอยากให้ AI ช่วย</h2>
-<ul>
-<li><strong>ผู้ช่วยทำคอนเทนต์</strong> เริ่มจากนักเขียนที่มีบทบาทและบริบทพร้อม ลองส่งบรีฟและปรับร่างโพสต์</li>
-<li><strong>ทีมร่างและตรวจงาน</strong> ลองใช้ผู้ช่วยสองบทบาท ให้ตัวหนึ่งร่าง อีกตัวตรวจความถูกต้องก่อนนำไปใช้</li>
-<li><strong>ตรวจและอนุมัติไฟล์ส่งลูกค้า</strong> ลองตรวจผล QA และเลือกไฟล์ฉบับที่อนุมัติ แม้มีเวอร์ชันใหม่แล้ว</li>
-</ul>
-<p>ในรุ่นทดลองล่าสุด เลือก <strong>New Workspace → Start from an example</strong> แล้วนำเข้าเฉพาะบอตและบริบท หรือเลือกชุดเต็มพร้อมตัวอย่างงาน การสร้างชุดยังไม่เริ่มรัน Agent อัตโนมัติ</p>
-<p><a href="workspace-catalog.json">ดูรายละเอียดและคำสั่งตัวอย่างทั้งสามชุด</a></p></section>
-<section><h2>ทำไมถึงมี ClawDeck</h2>
-<p>เมื่อมีผู้ช่วย AI หลายตัวในหลายโปรเจกต์ งานไม่ได้จบแค่ถามแล้วได้คำตอบ คุณยังต้องจัดบริบท มอบหมาย ตามงาน ตรวจแก้ และเลือกผลงานที่จะใช้จริง</p>
-<p>ClawDeck พัฒนาขึ้นเพื่อรวมการจัดการเหล่านี้ไว้ในหน้าจอเดียว ลดภาระการสลับเครื่องมือและจัดการระบบเบื้องหลัง ให้คุณโฟกัสกับงานและตัดสินใจจากผลงานที่เห็น</p></section>
-<section id="credits" class="credits"><h2>ขับเคลื่อนด้วย thClaws<br>ต่อยอดด้วยความขอบคุณ</h2><p>ClawDeck เชื่อมต่อกับ <a href="https://thclaws.ai/">thClaws</a> เพื่อรัน Agent จัดการบอต และสั่งงาน ความสามารถของ Agent ในเส้นทางนี้มาจากระบบที่ทีม thClaws และผู้ร่วมพัฒนาโอเพนซอร์สสร้างไว้</p><p>ClawDeck เพิ่มพื้นที่จัดโปรเจกต์ บทสนทนา บอร์ดงาน และการตรวจรับผลงาน ขอบคุณทีม thClaws และผู้ร่วมพัฒนาทุกคนที่สร้างรากฐานให้เราต่อยอดได้</p><div class="links"><a href="https://thclaws.ai/">รู้จัก thClaws ↗</a><a href="https://github.com/thClaws/thClaws">ซอร์สและผู้ร่วมพัฒนาบน GitHub ↗</a></div>
-<p><strong>การเชื่อมต่อ Hermes — experimental stage</strong><br>อยู่ระหว่างพัฒนาและทดลองการเชื่อมต่อ ขณะนี้ยังไม่มีตัวเลือกใน UI ให้ผู้ใช้เลือกทดลอง Hermes ข้อมูลส่วนนี้แสดงทิศทางการพัฒนา</p>
-</section>
-<section><h2>เริ่มบน Mac แล้วขยายต่อ</h2>
-<p>รุ่นทดลองเริ่มบน Mac ส่วน Windows จะตามมาและยังไม่ได้ทดสอบ เดโมการตรวจและอนุมัติไฟล์ใช้ข้อมูลตัวอย่าง จึงลองได้โดยยังไม่ต้องเชื่อมระบบ Agent</p>
-<p>สำหรับการรันชุดทดลองบนเครื่อง ต้องมี Python 3.10 ขึ้นไป หากใช้ Agent จริงผ่าน thClaws ต้องมี official 0.159.0 และ Ollama พร้อมโมเดล หรือ OpenCode Go ที่ตั้งค่าแล้ว การทดลอง Agent ผ่าน UI ในปัจจุบันใช้ thClaws</p></section>
-<section id="pilot"><h2>ลองให้ทีมผู้ช่วย AI ช่วยงานของคุณ</h2>
-<p>อยากเริ่มจากผู้ช่วยคนเดียว หรือมีงานที่ต้องให้หลายบทบาทช่วยกัน? บอกประเภทงานและขั้นตอนที่ใช้อยู่ เพื่อร่วมทดลอง ClawDeck กับโจทย์จริงของคุณ</p>
-<a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">สนใจทดลองใช้</a>
-<small>ส่งความสนใจผ่าน GitHub Issue ซึ่งเป็นพื้นที่สาธารณะ ใช้โจทย์ตัวอย่างและไม่ใส่ข้อมูลส่วนตัวหรือไฟล์ลูกค้า</small></section>
-</main>
-<footer><span>ClawDeck Preview</span><span>Agent runtime: <a href="https://thclaws.ai/">thClaws</a> · <a href="https://github.com/BBM-Co-ORG/get-clawdeck">ติดตามโครงการบน GitHub</a></span></footer>
-</body></html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2fbff">
+  <meta name="description" content="จัดทีมผู้ช่วย AI ตามบทบาท คุยในกลุ่มทำงาน มอบหมายบนบอร์ด และตรวจผลงานใน ClawDeck รุ่นทดลองบน Mac">
+  <meta property="og:title" content="ClawDeck · จัดทีม AI ให้ทำงานด้วยกัน">
+  <meta property="og:description" content="จากแชตแรกถึงงานที่ตรวจรับ ใช้ภาพหน้าจอจริงและคู่มือภาษาไทยเพื่อเริ่มต้น">
+  <meta property="og:image" content="https://bbm-co-org.github.io/get-clawdeck/assets/screens/01-bots.webp">
+  <title>ClawDeck · จัดทีม AI ให้ทำงานด้วยกัน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#main" aria-label="ClawDeck หน้าแรก">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#00BFFF"/><path d="m9 11 3 10m3-12 3 12m3-14 3 14" fill="none" stroke="#092C4C" stroke-width="3" stroke-linecap="round"/></svg>
+        ClawDeck
+      </a>
+      <nav aria-label="เมนูหลัก">
+        <a href="#workflow">การทำงาน</a>
+        <a href="#examples">ต้นแบบ</a>
+        <a href="#guide">คู่มือ</a>
+        <a class="nav-cta" href="#pilot">ทดลองใช้</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="frame hero-layout">
+        <div class="hero-copy">
+          <h1>จัดทีม <span lang="en">AI</span><br class="desktop-break"> ให้ทำงาน<br class="wide-break"> ด้วยกัน</h1>
+          <p>คุยกับผู้ช่วยตามบทบาท เปิดกลุ่มเมื่อต้องทำงานร่วมกัน แล้วส่งงานขึ้นบอร์ดให้คนตรวจและอนุมัติ</p>
+          <div class="actions">
+            <a class="button" href="#guide">เริ่มจากคู่มือ</a>
+            <a class="text-link" href="#demo">ดูเดโมการตรวจรับ</a>
+          </div>
+          <p class="hero-note">รุ่นทดลองบน Mac · รันบอตด้วย <a href="#credits">thClaws</a></p>
+        </div>
+        <figure class="hero-figure">
+          <a href="assets/screens/01-bots.webp" aria-label="เปิดภาพแชตบอต ClawDeck ขนาดเต็ม">
+            <img src="assets/screens/01-bots.webp" alt="หน้าแชต ClawDeck แสดง Chief และทีมผู้เขียนกับผู้ตรวจในแถบซ้าย" width="1360" height="900" fetchpriority="high">
+          </a>
+          <figcaption><strong>พื้นที่ทำงานเดียว มีผู้ช่วยหลายบทบาท</strong><span>ภาพจากแอป · ข้อมูลตัวอย่าง</span></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="frame">
+        <h2 id="workflow-title">จากโจทย์แรกถึงงานที่ตรวจรับ</h2>
+        <ol class="workflow-steps">
+          <li><h3>คุยกับบอต</h3><p>เริ่มในแชตกับผู้ช่วยที่เหมาะกับงาน ถ้าต้องแบ่งงาน ให้ Chief ช่วยหาผู้รับและติดตามผล</p></li>
+          <li><h3>รวมทีมในกลุ่มทำงาน</h3><p>เลือกคนและบอตที่เกี่ยวข้อง แยกหัวข้อสำหรับบรีฟ ร่าง และข้อแก้ไข แล้วเชื่อมโครงการเมื่อจำเป็น</p></li>
+          <li><h3>ส่งงานขึ้นบอร์ด</h3><p>เปลี่ยนข้อสรุปเป็นการ์ดที่มีผู้รับผิดชอบและเกณฑ์ตรวจรับ เปิดร่างกับไฟล์ก่อนอนุมัติ</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="guide" class="frame section" aria-labelledby="guide-title">
+      <div class="section-intro">
+        <h2 id="guide-title">เริ่มใช้ ClawDeck ทีละขั้น</h2>
+        <p>ภาพจากรุ่น <code>998c269</code> ใช้ข้อมูลสมมติ กดภาพเพื่อเปิดดูขนาดเต็ม</p>
+      </div>
+      <div class="guide-layout">
+        <article class="guide-chapter">
+          <h3>1. สร้างพื้นที่และเลือกทีม</h3>
+          <p>กด <strong>สร้างพื้นที่</strong> แล้วเลือก <strong>เริ่มจากต้นแบบ</strong> นำเข้าเฉพาะทีมและบริบท หรือเพิ่มตัวอย่างงานด้วย ตรวจบรีฟและเปลี่ยนข้อมูลให้ตรงกับงานของคุณ</p>
+          <p>เมื่อพร้อมใช้บอตจริง เปิดเมนูพื้นที่ <strong>⋯ → ผู้ให้บริการและโมเดล</strong> ตั้งโมเดลของแต่ละบอต แล้วกด Power เพื่อเริ่มพื้นที่</p>
+          <a class="guide-shot template-shot" href="assets/screens/03-workspace-template.webp" aria-label="ดูหน้าตั้งต้นแบบพื้นที่ขนาดเต็ม"><img src="assets/screens/03-workspace-template.webp" alt="หน้าสร้างพื้นที่ เลือกทีมคอนเทนต์และโหมดทีมพร้อมตัวอย่างงาน" width="1360" height="900" loading="lazy"></a>
+        </article>
+        <article class="guide-chapter">
+          <h3>2. คุยกับ Chief แล้วเปิดกลุ่มทำงาน</h3>
+          <p>ส่งเป้าหมายพร้อมข้อมูลต้นทางและเกณฑ์ตรวจรับในแท็บ <strong>บอต</strong> ถ้าหลายคนต้องคุยร่วมกัน เปิด <strong>กลุ่มทำงาน → สร้างกลุ่ม</strong> เลือกผู้ร่วมงานและบอต แล้วใช้หัวข้อแยกงานแต่ละเรื่อง</p>
+          <a class="guide-shot" href="assets/screens/04-working-group.webp" aria-label="ดูกลุ่มทำงานขนาดเต็ม"><img src="assets/screens/04-working-group.webp" alt="กลุ่มวางแผนเปิดตัวเมล็ดกาแฟ มีคนและบอตหลายบทบาท พร้อมแผงงานและไฟล์" width="1360" height="900" loading="lazy"></a>
+        </article>
+        <article class="guide-chapter">
+          <h3>3. วางแผนและตรวจรับบนบอร์ด</h3>
+          <p>เลือกโครงการแล้วสร้างการ์ด หรือใช้ <strong>วางแผนโครงการ</strong> ให้ Chief เสนอรายการงาน ตรวจข้อเสนอก่อนสร้างการ์ด จากนั้นเลือกว่าจะให้บอตเริ่มงานไหน เมื่อได้ผลงานให้เปิดการ์ดเพื่อตรวจและขอแก้หรือรับงาน</p>
+          <a class="guide-shot" href="assets/screens/05-board.webp" aria-label="ดูบอร์ดงานขนาดเต็ม"><img src="assets/screens/05-board.webp" alt="บอร์ดงานของโครงการ มีการ์ดบรีฟ ร่างโพสต์ และตรวจข้อความ" width="1360" height="900" loading="lazy"></a>
+        </article>
+      </div>
+      <div class="guide-more">
+        <h3>ดูหน้าจอตามงานที่ต้องทำ</h3>
+        <details>
+          <summary>ตั้งนัดและงานประจำ</summary>
+          <p>เปิด <strong>งานตามเวลา</strong> เลือกบอต เวลา และเขตเวลา ตรวจรอบถัดไปก่อนปล่อยให้ทำงาน ใช้ปุ่มบนแถวเพื่อพักเฉพาะรายการ</p>
+          <a class="guide-shot" href="assets/screens/06-schedules.webp"><img src="assets/screens/06-schedules.webp" alt="รายการงานตามเวลาแบบครั้งเดียวและรายสัปดาห์" width="1360" height="900" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>ดู Token audit และให้สิทธิ์สมาชิก</summary>
+          <p>เปิด <strong>รายละเอียดการตอบ</strong> ใต้ข้อความเพื่อดูจำนวน token ตาม API call ถ้ามีรอบลองใหม่ ระบบจะแสดงแยกกัน เจ้าของระบบและผู้ดูแลพื้นที่ให้สิทธิ์สมาชิกได้จาก <strong>⋯ → สมาชิกพื้นที่นี้</strong></p>
+          <div class="example-shots">
+            <a class="guide-shot" href="assets/screens/02-token-audit.webp"><img src="assets/screens/02-token-audit.webp" alt="ตัวอย่าง Token audit แยกรอบตอบผิดรูปแบบและรอบลองใหม่" width="546" height="276" loading="lazy"></a>
+            <a class="guide-shot" href="assets/screens/07-workspace-members.webp"><img src="assets/screens/07-workspace-members.webp" alt="หน้าสมาชิกพื้นที่พร้อมสิทธิ์ดู Token audit" width="1360" height="900" loading="lazy"></a>
+          </div>
+        </details>
+        <details>
+          <summary>เก็บพื้นที่และกู้ประวัติ</summary>
+          <p>เปิดชื่อพื้นที่ด้านบนแล้วเลือก <strong>คลังพื้นที่ทำงาน</strong> เลือกเก็บได้หลายรายการ ประวัติยังเปิดอ่านได้ เมื่อกู้คืนให้เริ่มบอตใหม่เมื่อพร้อม</p>
+          <a class="guide-shot" href="assets/screens/08-workspace-archive.webp"><img src="assets/screens/08-workspace-archive.webp" alt="คลังพื้นที่ทำงานที่ค้นชื่อและเลือกเก็บหลายรายการได้" width="1360" height="900" loading="lazy"></a>
+        </details>
+        <details>
+          <summary>เปลี่ยนภาษาและโหมดหน้าจอ</summary>
+          <p>เปิดเมนูชื่อบัญชี เลือกไทยหรือ English และโหมดสว่าง มืด หรือตามระบบ ไอคอนดินสอข้างชื่อเปิดการแก้โปรไฟล์</p>
+          <a class="guide-shot" href="assets/screens/09-account-settings.webp"><img src="assets/screens/09-account-settings.webp" alt="เมนูตั้งค่าบัญชีพร้อมตัวเลือกภาษาและโหมดหน้าจอ" width="1360" height="900" loading="lazy"></a>
+        </details>
+      </div>
+    </section>
+
+    <section id="examples" class="examples section" aria-labelledby="examples-title">
+      <div class="frame">
+        <div class="section-intro">
+          <h2 id="examples-title">เลือกต้นแบบตามงานของคุณ</h2>
+          <p>นำเข้าทีมพร้อมบทบาทและโจทย์ตัวอย่าง หรือเลือกคำสั่งจากคลังไปใช้กับบอตที่มีอยู่</p>
+        </div>
+        <ul class="template-list">
+          <li><strong>ทีมคอนเทนต์ธุรกิจเล็ก</strong><span>จากข้อมูลสินค้าไปถึงร่างโพสต์และการตรวจข้อเท็จจริง</span></li>
+          <li><strong>ทีมเตรียมข้อเสนอขาย</strong><span>แยกข้อมูลลูกค้า ขอบเขตงาน และประเด็นที่ต้องตกลงก่อนส่ง</span></li>
+          <li><strong>ทีมตอบลูกค้า</strong><span>ร่างคำตอบจากข้อมูลที่มี และส่งต่อเคสที่ต้องให้คนตัดสินใจ</span></li>
+          <li><strong>ทีมสรุปประชุม</strong><span>จับมติ ผู้รับผิดชอบ และสิ่งที่ยังต้องติดตาม</span></li>
+          <li><strong>ทีมสร้างบทเรียน</strong><span>ออกแบบบทเรียน ร่างสื่อ และให้ผู้ตรวจเทียบกับโจทย์</span></li>
+        </ul>
+        <div class="actions">
+          <a class="button secondary" href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces">ดูต้นแบบพื้นที่ทั้งหมด</a>
+          <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/prompts">เปิดคลังคำสั่งตัวอย่าง</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="frame section demo-layout" aria-labelledby="demo-title">
+      <div>
+        <h2 id="demo-title">ดูว่าทีมตรวจรับไฟล์อย่างไร</h2>
+        <p>ในเดโม ทีมอนุมัติภาพ v1 แล้วมี v2 ตามมา ClawDeck ยังเปิดภาพ v1 ที่ตรวจแล้วพร้อมผล QA และหลักฐานอนุมัติได้</p>
+        <p class="fine-print">คลิป 45 วินาทีจาก UI รุ่นก่อน ข้อมูลและผล QA เป็นตัวอย่าง ภาพในคู่มือด้านบนเป็น UI ปัจจุบัน</p>
+        <a class="text-link" href="workspace-catalog.json">ดูชุดตัวอย่างในเดโม</a>
+      </div>
+      <video poster="demo/release.png" controls playsinline preload="none" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck">
+        <source src="demo.mp4" type="video/mp4">
+        <p><a href="demo.mp4">เปิดคลิปเดโม ClawDeck</a></p>
+      </video>
+    </section>
+
+    <section id="credits" class="frame section credits" aria-labelledby="credits-title">
+      <h2 id="credits-title">ClawDeck ทำงานร่วมกับ thClaws</h2>
+      <div>
+        <p><strong>ClawDeck</strong> เริ่มจากโจทย์ที่คนมีผู้ช่วย AI หลายตัว แต่ยังต้องแบ่งบทบาท ตามงาน และตัดสินใจจากผลงานในที่เดียว จึงรวมแชต กลุ่มทำงาน บอร์ด และการตรวจรับไว้ด้วยกัน</p>
+        <p><strong>thClaws</strong> เป็น runtime โอเพนซอร์สที่ใช้รันบอตและเครื่องมือ ขอบคุณทีม thClaws และผู้ร่วมพัฒนาที่สร้างรากฐานให้ ClawDeck ต่อยอด การเชื่อมต่อ Hermes ยังอยู่ระหว่างทดลองและยังไม่มีตัวเลือกให้ใช้ในหน้าแอป</p>
+        <div class="actions"><a class="text-link" href="https://thclaws.ai/">รู้จัก thClaws</a><a class="text-link" href="https://github.com/thClaws/thClaws">ซอร์สและผู้ร่วมพัฒนา</a></div>
+      </div>
+    </section>
+
+    <section id="pilot" class="pilot" aria-labelledby="pilot-title">
+      <div class="frame pilot-inner">
+        <div>
+          <h2 id="pilot-title">เริ่มจากงานแรกของทีมคุณ</h2>
+          <p>รุ่นทดลองเริ่มบน Mac และยังไม่ได้ทดสอบบน Windows หากต้องการรันบอตบนเครื่อง ใช้ Python 3.10 ขึ้นไป, thClaws 0.159.0 และ Ollama พร้อมโมเดลหรือ OpenCode Go ที่ตั้งค่าแล้ว</p>
+        </div>
+        <div>
+          <a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">สนใจทดลองใช้</a>
+          <p class="fine-print">GitHub Issue เป็นพื้นที่สาธารณะ ใช้โจทย์ตัวอย่างและเว้นข้อมูลส่วนตัวหรือข้อมูลลูกค้า</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="frame site-footer">
+    <strong>ClawDeck Preview</strong>
+    <div><a href="#guide">คู่มือภาษาไทย</a><a href="https://github.com/BBM-Co-ORG/get-clawdeck">GitHub</a><a rel="license" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></div>
+  </footer>
+</body>
+</html>
