@@ -12,7 +12,15 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 
 - [ต้นแบบพื้นที่ทำงาน](templates/workspaces/) มีทีมคอนเทนต์ธุรกิจเล็ก ทีมเตรียมข้อเสนอขาย ทีมตอบลูกค้า ทีมสรุปประชุม และทีมสร้างบทเรียน
 - [คลังคำสั่งตัวอย่าง](templates/prompts/) ใช้คัดลอกไปส่งให้บอตที่คุณมีอยู่แล้ว
-- [เดโมการตรวจรับไฟล์](https://bbm-co-org.github.io/get-clawdeck/#demo) ใช้ UI รุ่นก่อนพร้อมข้อมูลสมมติ ดูภาพ UI รุ่นปัจจุบันในคู่มือด้านบน
+- [เดโมการตรวจรับไฟล์](https://bbm-co-org.github.io/get-clawdeck/#demo) บันทึกจาก UI รุ่นปัจจุบัน ใช้ไฟล์และข้อมูล QA สมมติ
+
+## ดาวน์โหลดและติดตั้ง
+
+- **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/get-clawdeck/archive/refs/heads/main.zip)
+- **แอป ClawDeck** อยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck) และยังไม่มีตัวติดตั้งสาธารณะ ผู้ที่ได้รับสิทธิ์ดาวน์โหลดจาก **Code → Download ZIP** ใน repo แอปได้ เมื่อแตกชุดทดลองแล้ว ให้เปิด `ClawDeck.command` หรือรัน `python3 server.py` ในโฟลเดอร์แอป แล้วเข้า [หน้าแชตบน Mac เครื่องนั้น](http://127.0.0.1:18800/bots)
+- **thClaws** ใช้รันบอตและเครื่องมือ ดาวน์โหลด [thClaws 0.159.0 Universal สำหรับ macOS](https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg) และติดตั้งใน `/Applications`
+
+[ดูขั้นตอนติดตั้งและตั้งค่าโมเดล](https://bbm-co-org.github.io/get-clawdeck/#install)
 
 ## Runtime และความพร้อมใช้งาน
 

@@ -9,7 +9,7 @@
   <meta property="og:description" content="จากแชตแรกถึงงานที่ตรวจรับ ใช้ภาพหน้าจอจริงและคู่มือภาษาไทยเพื่อเริ่มต้น">
   <meta property="og:image" content="https://bbm-co-org.github.io/get-clawdeck/assets/screens/01-bots.webp">
   <title>ClawDeck · จัดทีม AI ให้ทำงานด้วยกัน</title>
-  <link rel="stylesheet" href="style.css?v=vivid-20261208">
+  <link rel="stylesheet" href="style.css?v=install-20261208">
 </head>
 <body>
   <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -20,9 +20,10 @@
         ClawDeck
       </a>
       <nav aria-label="เมนูหลัก">
-        <a href="#workflow">การทำงาน</a>
+        <a href="#demo">เดโม</a>
         <a href="#examples">ต้นแบบ</a>
         <a href="#guide">คู่มือ</a>
+        <a href="#install">ติดตั้ง</a>
         <a class="nav-cta" href="#pilot">ทดลองใช้</a>
       </nav>
     </div>
@@ -134,14 +135,56 @@
     <section id="demo" class="frame section demo-layout" aria-labelledby="demo-title">
       <div>
         <h2 id="demo-title">ดูว่าทีมตรวจรับไฟล์อย่างไร</h2>
-        <p>ในเดโม ทีมอนุมัติภาพ v1 แล้วมี v2 ตามมา ClawDeck ยังเปิดภาพ v1 ที่ตรวจแล้วพร้อมผล QA และหลักฐานอนุมัติได้</p>
-        <p class="fine-print">คลิป 45 วินาทีจาก UI รุ่นก่อน ข้อมูลและผล QA เป็นตัวอย่าง ภาพในคู่มือด้านบนเป็น UI ปัจจุบัน</p>
-        <a class="text-link" href="workspace-catalog.json">ดูชุดตัวอย่างในเดโม</a>
+        <p>เปิดการ์ดและอ่านผล QA ตรวจโปสเตอร์ <strong>v1</strong> แม้ใน Library จะมี <strong>v2</strong> แล้ว จากนั้นอนุมัติ ปล่อยไฟล์ และดาวน์โหลดฉบับที่ตรวจรับ</p>
+        <p class="fine-print">คลิป 36 วินาทีจาก UI รุ่น <code>998c269</code> พร้อมคำอธิบายภาษาไทยบนจอ เดโมใช้ข้อมูลสมมติและไม่เรียกโมเดล</p>
+        <div class="actions"><a class="text-link" href="workspace-catalog.json">ดูชุดตัวอย่างในเดโม</a><a class="text-link" href="demo.mp4?v=approval-998c269" download="clawdeck-approval-demo.mp4">ดาวน์โหลดคลิป MP4</a></div>
       </div>
-      <video poster="demo/release.png" controls playsinline preload="none" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck">
-        <source src="demo.mp4" type="video/mp4">
-        <p><a href="demo.mp4">เปิดคลิปเดโม ClawDeck</a></p>
+      <video poster="demo/approval-998c269.webp" width="1280" height="800" controls playsinline preload="none" aria-label="เดโมการตรวจและอนุมัติไฟล์ใน ClawDeck">
+        <source src="demo.mp4?v=approval-998c269" type="video/mp4">
+        <p><a href="demo.mp4?v=approval-998c269">เปิดคลิปเดโม ClawDeck</a></p>
       </video>
+    </section>
+
+    <section class="install section" id="install" aria-labelledby="install-title">
+      <div class="frame">
+        <div class="section-intro">
+          <h2 id="install-title">ดาวน์โหลดและเปิดใช้บน Mac</h2>
+          <p>เว็บ เดโม และต้นแบบเปิดให้เข้าถึงได้ ส่วนแอป ClawDeck ยังอยู่ในรอบทดลองสำหรับผู้ที่ได้รับสิทธิ์</p>
+        </div>
+        <div class="download-layout">
+          <div>
+            <h3>Public repo ของ ClawDeck</h3>
+            <p><strong>BBM-Co-ORG/get-clawdeck</strong> เก็บเว็บ เดโม และต้นแบบสำหรับดาวน์โหลด ตัวแอปอยู่ใน repo แยก <strong>BBM-Co-ORG/clawdeck</strong> ที่ต้องได้รับสิทธิ์ก่อน และยังไม่มีตัวติดตั้ง ClawDeck แบบสาธารณะ</p>
+            <div class="actions">
+              <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck">เปิด public repo</a>
+              <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/archive/refs/heads/main.zip">ดาวน์โหลดเว็บและต้นแบบ (ZIP)</a>
+            </div>
+          </div>
+          <div>
+            <h3>สิ่งที่ต้องเตรียม</h3>
+            <p>ใช้ macOS และ <a href="https://www.python.org/downloads/macos/">Python 3.10 ขึ้นไป</a> เพื่อเปิด ClawDeck ถ้าต้องการให้บอตทำงาน ให้ติดตั้ง thClaws ทางการรุ่น <strong>0.159.0 Universal</strong> ไว้ใน <code>/Applications</code></p>
+            <div class="actions"><a class="button secondary" href="https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg">ดาวน์โหลด thClaws สำหรับ Mac</a></div>
+          </div>
+        </div>
+        <div class="setup-layout">
+          <div>
+            <h3>เปิด ClawDeck จากชุดทดลอง</h3>
+            <p>ผู้ที่ได้รับสิทธิ์เข้า <a href="https://github.com/BBM-Co-ORG/clawdeck">repo แอป ClawDeck</a> ให้เลือก <strong>Code → Download ZIP</strong> แล้วแตกไฟล์ ถ้าได้รับโฟลเดอร์ชุดทดลองมาแล้วให้ใช้โฟลเดอร์นั้น เปิด <code>ClawDeck.command</code> หรือรันคำสั่งต่อไปนี้จากโฟลเดอร์แอป</p>
+            <pre class="launch-command" aria-label="คำสั่งเปิด ClawDeck"><code>python3 --version
+python3 server.py</code></pre>
+            <p>เปิด Terminal ค้างไว้ แล้วเข้า <a href="http://127.0.0.1:18800/bots">127.0.0.1:18800/bots</a> ครั้งแรกให้สร้างบัญชี Owner และยืนยันบน Mac ที่รันเซิร์ฟเวอร์</p>
+          </div>
+          <div id="runtime">
+            <h3>ตั้งค่า thClaws และโมเดล</h3>
+            <p>ClawDeck จัดพื้นที่ แชต บอร์ด และการตรวจรับ ส่วน thClaws รันบอตและเครื่องมือ คุณเปิดเดโมหรือลองตรวจรับข้อมูลตัวอย่างได้ก่อนตั้งโมเดล</p>
+            <ol class="runtime-steps">
+              <li>กด Power เพื่อเริ่มพื้นที่ แล้วเปิด <strong>⋯ → ผู้ให้บริการและโมเดล</strong></li>
+              <li>เลือก <a href="https://ollama.com/download/mac">Ollama</a> พร้อมโมเดลบนเครื่อง หรือเปิด thClaws Web UI จากเมนูนี้เพื่อตั้งค่า <a href="https://opencode.ai/docs/console/go/">OpenCode Go</a> สำหรับพื้นที่นั้น</li>
+              <li>โหลดรายการโมเดลใหม่ เลือกโมเดลในโปรไฟล์บอต แล้วลองส่งข้อความในแท็บ <strong>บอต</strong></li>
+            </ol>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="credits" class="frame section credits" aria-labelledby="credits-title">
@@ -157,7 +200,7 @@
       <div class="frame pilot-inner">
         <div>
           <h2 id="pilot-title">เริ่มจากงานแรกของทีมคุณ</h2>
-          <p>รุ่นทดลองเริ่มบน Mac และยังไม่ได้ทดสอบบน Windows หากต้องการรันบอตบนเครื่อง ใช้ Python 3.10 ขึ้นไป, thClaws 0.159.0 และ Ollama พร้อมโมเดลหรือ OpenCode Go ที่ตั้งค่าแล้ว</p>
+          <p>รุ่นทดลองเริ่มบน Mac หากต้องการลองกับงานของคุณ บอกขั้นตอนที่อยากทดลองเพื่อขอสิทธิ์เข้าชุดทดลอง</p>
         </div>
         <div>
           <a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">สนใจทดลองใช้</a>
@@ -168,7 +211,7 @@
   </main>
   <footer class="frame site-footer">
     <strong>ClawDeck Preview</strong>
-    <div><a href="#guide">คู่มือภาษาไทย</a><a href="https://github.com/BBM-Co-ORG/get-clawdeck">GitHub</a><a rel="license" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></div>
+    <div><a href="#guide">คู่มือภาษาไทย</a><a href="#install">ติดตั้ง</a><a href="https://github.com/BBM-Co-ORG/get-clawdeck">Public repo</a><a rel="license" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a></div>
   </footer>
 </body>
 </html>

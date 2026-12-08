@@ -212,6 +212,31 @@ nav .nav-cta { border: 1px solid var(--line); border-radius: 9px; padding-inline
 .demo-layout p, .credits p, .pilot p { color: var(--muted); margin-top: 16px; }
 .demo-layout .text-link { display: inline-block; margin-top: 14px; }
 .demo-layout video { width: 100%; border-radius: 14px; background: var(--ink); }
+.install { background: var(--tray); }
+.download-layout, .setup-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 44px;
+}
+.download-layout > div, .setup-layout > div {
+  min-width: 0;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+}
+.install h3 + p, .setup-layout p { margin-top: 12px; }
+.install p, .runtime-steps { color: var(--muted); }
+.install .actions { margin-top: 14px; }
+.setup-layout { margin-top: 40px; }
+.launch-command {
+  padding: 14px 17px;
+  background: var(--ink);
+  color: #f3faff;
+  border-radius: 10px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.runtime-steps { margin: 12px 0 0; padding-inline-start: 25px; }
+.runtime-steps li { margin-top: 7px; }
 .credits { border-top: 1px solid var(--line); padding-top: 52px; }
 .credits p:first-child { margin-top: 0; }
 .pilot { background: #dcf6ff; padding-block: 52px; }
@@ -239,7 +264,7 @@ nav .nav-cta { border: 1px solid var(--line); border-radius: 9px; padding-inline
   nav { width: 100%; gap: 4px 15px; }
   nav .nav-cta { padding-inline: 8px; }
   .desktop-break { display: initial; }
-  .workflow-steps, .guide-layout, .example-shots { grid-template-columns: minmax(0, 1fr); }
+  .workflow-steps, .guide-layout, .example-shots, .download-layout, .setup-layout { grid-template-columns: minmax(0, 1fr); }
   .workflow-steps { gap: 20px; }
   .guide-chapter:first-child { grid-row: auto; }
   .section-intro { align-items: start; flex-direction: column; }
