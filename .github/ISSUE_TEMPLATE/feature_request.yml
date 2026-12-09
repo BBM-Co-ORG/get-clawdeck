@@ -1,0 +1,19 @@
+name: เสนอการปรับปรุง
+description: เล่างานที่อยากให้ ClawDeck ช่วย ด้วยข้อมูลสมมติ
+title: "[ข้อเสนอ] "
+body:
+  - type: markdown
+    attributes:
+      value: "ข้อเสนอนี้เป็นสาธารณะ ใช้ข้อมูลสมมติและไม่แนบข้อมูลลูกค้าหรือข้อมูลลับ"
+  - type: textarea
+    id: task
+    attributes:
+      label: งานที่ต้องการทำและปัญหาที่พบ
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: ผลลัพธ์ที่อยากได้
+    validations:
+      required: true

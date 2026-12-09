@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2fbff">
-  <meta name="description" content="จัดทีมผู้ช่วย AI ตามบทบาท คุยในกลุ่มทำงาน มอบหมายบนบอร์ด และตรวจผลงานใน ClawDeck รุ่นทดลองบน Mac">
+  <meta name="description" content="ClawDeck คือแอปจัดทีมผู้ช่วย AI บน Mac รวมแชต กลุ่มทำงาน และบอร์ด ให้คนแบ่งงาน ติดตามร่าง และตรวจรับผลงานในที่เดียว">
   <meta property="og:title" content="ClawDeck · จัดทีม AI ให้ทำงานด้วยกัน">
   <meta property="og:description" content="จากแชตแรกถึงงานที่ตรวจรับ ใช้ภาพหน้าจอจริงและคู่มือภาษาไทยเพื่อเริ่มต้น">
   <meta property="og:image" content="https://bbm-co-org.github.io/get-clawdeck/assets/screens/01-bots.webp">
   <title>ClawDeck · จัดทีม AI ให้ทำงานด้วยกัน</title>
-  <link rel="stylesheet" href="style.css?v=install-20261208">
+  <link rel="stylesheet" href="style.css?v=homepage-20261210">
 </head>
 <body>
   <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -20,11 +20,11 @@
         ClawDeck
       </a>
       <nav aria-label="เมนูหลัก">
-        <a href="#demo">เดโม</a>
-        <a href="#examples">ต้นแบบ</a>
-        <a href="#guide">คู่มือ</a>
-        <a href="#install">ติดตั้ง</a>
-        <a class="nav-cta" href="#pilot">ทดลองใช้</a>
+        <a href="#workflow">รู้จัก ClawDeck</a>
+        <a href="#examples">เทมเพลต</a>
+        <a href="#first-job">เริ่มงานแรก</a>
+        <a href="#help">ช่วยเหลือ</a>
+        <a class="nav-cta" href="#install">ดาวน์โหลด</a>
       </nav>
     </div>
   </header>
@@ -33,13 +33,13 @@
     <div class="hero">
       <div class="frame hero-layout">
         <div class="hero-copy">
-          <h1>จัดทีม <span lang="en">AI</span><br class="desktop-break"> ให้ทำงาน<br class="wide-break"> ด้วยกัน</h1>
-          <p>คุยกับผู้ช่วยตามบทบาท เปิดกลุ่มเมื่อต้องทำงานร่วมกัน แล้วส่งงานขึ้นบอร์ดให้คนตรวจและอนุมัติ</p>
+          <h1>ClawDeck<br>แอปจัดทีม<br>ผู้ช่วย <span lang="en">AI</span></h1>
+          <p>ClawDeck เป็นแอปบน Mac ที่รวมแชตกับบอต กลุ่มทำงาน และบอร์ดไว้ในที่เดียว คุณเลือกผู้ช่วย AI ตามบทบาท แบ่งงาน ติดตามร่าง และตรวจรับผลงานก่อนนำไปใช้</p>
           <div class="actions">
-            <a class="button" href="#guide">เริ่มจากคู่มือ</a>
-            <a class="text-link" href="#demo">ดูเดโมการตรวจรับ</a>
+            <a class="button" href="#install">ดาวน์โหลดสำหรับ Mac</a>
+            <a class="text-link" href="#first-job">ทำงานแรกตามคู่มือ</a>
           </div>
-          <p class="hero-note">รุ่นทดลองบน Mac · รันบอตด้วย <a href="#credits">thClaws</a></p>
+          <p class="hero-note">Public Preview 0.1.0-dev.4 · Apple Silicon · macOS 13+<br>รันบอตด้วย <a href="#credits">thClaws</a></p>
         </div>
         <figure class="hero-figure">
           <a href="assets/screens/01-bots.webp" aria-label="เปิดภาพแชตบอต ClawDeck ขนาดเต็ม">
@@ -50,9 +50,15 @@
       </div>
     </div>
 
+    <div class="start-here frame" aria-label="เลือกทางเริ่มต้น">
+      <p><strong>เพิ่งรู้จัก?</strong> <a href="#demo">ดูเดโมการตรวจรับ</a></p>
+      <p><strong>พร้อมลองใช้?</strong> <a href="#install">ตรวจรุ่นและติดตั้ง</a></p>
+      <p><strong>ใช้อยู่แล้ว?</strong> <a href="#guide">เปิดคู่มือตามงาน</a> · <a href="#help">แก้ปัญหา</a></p>
+    </div>
+
     <section class="workflow" id="workflow" aria-labelledby="workflow-title">
       <div class="frame">
-        <h2 id="workflow-title">จากโจทย์แรกถึงงานที่ตรวจรับ</h2>
+        <h2 id="workflow-title">ทีม AI ทำงานอย่างไรใน ClawDeck</h2>
         <ol class="workflow-steps">
           <li><h3>คุยกับบอต</h3><p>เริ่มในแชตกับผู้ช่วยที่เหมาะกับงาน ถ้าต้องแบ่งงาน ให้ Chief ช่วยหาผู้รับและติดตามผล</p></li>
           <li><h3>รวมทีมในกลุ่มทำงาน</h3><p>เลือกคนและบอตที่เกี่ยวข้อง แยกหัวข้อสำหรับบรีฟ ร่าง และข้อแก้ไข แล้วเชื่อมโครงการเมื่อจำเป็น</p></li>
@@ -61,9 +67,26 @@
       </div>
     </section>
 
+    <section id="first-job" class="frame section first-job" aria-labelledby="first-job-title">
+      <div class="section-intro">
+        <h2 id="first-job-title">งานแรก: ร่างโพสต์หนึ่งชิ้นให้คนตรวจรับ</h2>
+        <p>ใช้ข้อมูลสมมติ ทำตามได้ใน Public Preview 0.1.0-dev.4 โดยส่งร่างให้ผู้ตรวจเอง วงแก้อัตโนมัติแยกอยู่ใน <a href="#examples">รุ่นพัฒนา</a></p>
+      </div>
+      <ol class="first-job-steps">
+        <li><h3>ติดตั้งและเตรียมโมเดล</h3><p>ทำตาม <a href="#install">วิธีติดตั้ง</a> เปิด ClawDeck Preview และสร้างบัญชี Owner ครั้งแรก ติดตั้ง thClaws แล้ว <a href="#runtime">เลือกผู้ให้บริการและโมเดล</a> ก่อนเรียกบอตจริง</p></li>
+        <li><h3>เริ่มพื้นที่จากทีมคอนเทนต์</h3><p>เลือก <strong>สร้างพื้นที่ → เริ่มจากต้นแบบ → ทีมคอนเทนต์ธุรกิจเล็ก</strong> ตรวจบทบาทผู้เขียนและผู้ตรวจ ตั้งโมเดลของบอต แล้วเริ่มพื้นที่ด้วย Power ดู <a href="#guide">ภาพหน้าจอประกอบ</a></p></li>
+        <li><h3>ให้ผู้เขียนร่างจากบรีฟนี้</h3><p>เปิดแชตกับบอตผู้เขียน คัดลอกโจทย์ตัวอย่างด้านล่าง เปลี่ยนข้อมูลเมื่อใช้กับงานของคุณ</p>
+          <blockquote class="sample-brief">ร่างโพสต์ Facebook ภาษาไทย 1 ชิ้น ไม่เกิน 120 คำ สำหรับร้านกาแฟสมมติ “เช้าวันดี” กลุ่มผู้อ่านคือคนทำงานใกล้ร้าน เป้าหมายให้แวะซื้อก่อนเข้างาน ข้อมูลยืนยัน: อเมริกาโนเย็นแก้วละ 65 บาท เปิดจันทร์–ศุกร์ 07:00–16:00 รับที่หน้าร้านเท่านั้น ไม่มีโปรโมชัน ส่งมอบหัวเรื่อง เนื้อหา และคำชวนมาหน้าร้าน ให้เมย์เป็นคนตรวจรับ ห้ามแต่งส่วนลด สาขา หรือบริการจัดส่งเพิ่ม</blockquote>
+        </li>
+        <li><h3>ให้ผู้ตรวจอ่านร่างจริง แล้วขอแก้</h3><p>คัดลอกบรีฟพร้อมร่างฉบับเต็มส่งให้บอตผู้ตรวจ ขอให้ตรวจราคา เวลา เงื่อนไข ความยาว และข้อมูลที่แต่งเพิ่ม หากมีข้อแก้ ส่งร่างพร้อมผลตรวจกลับให้ผู้เขียน แล้วนำฉบับใหม่ให้ผู้ตรวจอ่านอีกครั้ง</p></li>
+        <li><h3>เก็บฉบับผ่านบน Board ให้คนรับงาน</h3><p>สร้างการ์ดในโครงการ ระบุเมย์เป็นผู้ตรวจรับในรายละเอียด พร้อมเกณฑ์เดิม แนบหรือวางร่างฉบับที่ตรวจผ่านให้ครบ ให้คนอ่านและรับงานก่อนเผยแพร่จริง ดู <a href="#demo">เดโมการตรวจรับ</a> ประกอบ</p></li>
+      </ol>
+      <p class="completion-note"><strong>ทำครบเมื่อ:</strong> มีโพสต์ฉบับสุดท้ายที่ตรงข้อเท็จจริง มีผลตรวจของบอต และคนที่รับผิดชอบตรวจรับบน Board แล้ว หากบอตไม่ตอบ ให้เริ่มจาก <a href="#help">ศูนย์ช่วยเหลือ</a></p>
+    </section>
+
     <section id="guide" class="frame section" aria-labelledby="guide-title">
       <div class="section-intro">
-        <h2 id="guide-title">เริ่มใช้ ClawDeck ทีละขั้น</h2>
+        <h2 id="guide-title">คู่มือและหน้าจอตามงาน</h2>
         <p>ภาพจากรุ่น <code>998c269</code> ใช้ข้อมูลสมมติ กดภาพเพื่อเปิดดูขนาดเต็ม</p>
       </div>
       <div class="guide-layout">
@@ -115,18 +138,30 @@
     <section id="examples" class="examples section" aria-labelledby="examples-title">
       <div class="frame">
         <div class="section-intro">
-          <h2 id="examples-title">เลือกต้นแบบตามงานของคุณ</h2>
-          <p>นำเข้าทีมพร้อมบทบาทและโจทย์ตัวอย่าง หรือเลือกคำสั่งจากคลังไปใช้กับบอตที่มีอยู่</p>
+          <h2 id="examples-title">เริ่มงานจากเทมเพลตทั้งห้า</h2>
+          <p>มีบรีฟแบบเติมช่องว่าง บทบาท และเกณฑ์ตรวจให้ปรับ ใช้ข้อมูลของคุณแล้วเลือกบอตจากกลุ่มที่ทำงานอยู่</p>
         </div>
+        <p class="template-availability"><strong>วงงานนี้ใช้กับรุ่นพัฒนาล่าสุด</strong> สำหรับผู้ได้รับสิทธิ์ทดลอง ยังไม่รวมใน DMG Public Preview 0.1.0-dev.4 ที่เปิดให้ดาวน์โหลดด้านล่าง <a href="https://github.com/BBM-Co-ORG/get-clawdeck/releases/tag/v0.1.0-dev.4">ตรวจรายละเอียดรุ่นก่อนเริ่ม</a></p>
+        <ol class="template-start">
+          <li><h3>ปรับบรีฟให้เป็นงานของคุณ</h3><p>เติมข้อมูลที่ยืนยันแล้ว ระบุชิ้นงาน ผู้ตรวจรับ และสิ่งที่ถือว่าส่งมอบครบ ตรวจข้อมูลที่จำเป็นก่อนเริ่ม</p></li>
+          <li><h3>เลือกบอตแล้วเริ่มวงตรวจ</h3><p>เลือกผู้ร่างกับผู้ตรวจคนละตัวใน Working Groups บอตใช้บรีฟและเกณฑ์ชุดเดียวกันร่าง ตรวจ ส่งกลับแก้ และตรวจฉบับใหม่</p></li>
+          <li><h3>ส่งฉบับผ่านให้คนตรวจรับ</h3><p>ส่งร่างฉบับเดียวกับที่ Reviewer ตรวจผ่านขึ้น Board แล้วอ่านเนื้อหาจริงก่อนรับงานหรือนำไปใช้</p></li>
+        </ol>
+        <p class="template-limit">ตั้งรอบแก้เพิ่มเติมได้ 0–2 รอบ วงงานหยุดเมื่อผ่านหรือครบกำหนด หากยังไม่ผ่านหรือยืนยันผลไม่ได้ ให้ตรวจโจทย์และผลก่อนเริ่มใหม่ ผลตรวจของบอตยังอาจพลาดได้</p>
         <ul class="template-list">
-          <li><strong>ทีมคอนเทนต์ธุรกิจเล็ก</strong><span>จากข้อมูลสินค้าไปถึงร่างโพสต์และการตรวจข้อเท็จจริง</span></li>
-          <li><strong>ทีมเตรียมข้อเสนอขาย</strong><span>แยกข้อมูลลูกค้า ขอบเขตงาน และประเด็นที่ต้องตกลงก่อนส่ง</span></li>
-          <li><strong>ทีมตอบลูกค้า</strong><span>ร่างคำตอบจากข้อมูลที่มี และส่งต่อเคสที่ต้องให้คนตัดสินใจ</span></li>
-          <li><strong>ทีมสรุปประชุม</strong><span>จับมติ ผู้รับผิดชอบ และสิ่งที่ยังต้องติดตาม</span></li>
-          <li><strong>ทีมสร้างบทเรียน</strong><span>ออกแบบบทเรียน ร่างสื่อ และให้ผู้ตรวจเทียบกับโจทย์</span></li>
+          <li><strong><a href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces/small-business-content">Content · โพสต์พร้อมตรวจ</a></strong><span>ร่างโพสต์จากกลุ่มผู้อ่าน ช่องทาง และข้อเท็จจริงของคุณ ใช้ผู้ร่างกับผู้ตรวจผ่าน Draft Review</span></li>
+          <li><strong><a href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces/customer-support-team">Support · คำตอบลูกค้า</a></strong><span>ใช้ข้อมูลเคสและนโยบายที่ให้ไว้ ร่างคำตอบพร้อมหมายเหตุให้เจ้าของเคส แยกเรื่องที่ยังต้องยืนยัน</span></li>
+          <li><strong><a href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces/meeting-action-team">Meeting · สรุปประชุม</a></strong><span>แยกมติ ข้อเสนอ และงานพร้อมผู้รับผิดชอบ กำหนดส่ง และเกณฑ์ส่งมอบจากบันทึกจริง</span></li>
+          <li><strong><a href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces/client-proposal-team">Client Proposal · ข้อเสนอขาย</a></strong><span>เลือกผู้วิเคราะห์ ผู้ร่าง และผู้ตรวจ แยกคำขอลูกค้าจากราคา ขอบเขต และกำหนดส่งที่ยืนยันแล้ว</span></li>
+          <li><strong><a href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces/learning-material-team">Learning Material · บทเรียน</a></strong><span>เลือกผู้ออกแบบ ผู้เขียน ผู้ตรวจ และเวอร์ชันไฟล์อ้างอิง ตรวจทั้งบทเรียน แบบฝึกหัด และเฉลยก่อนส่งให้เจ้าของงานรับ</span></li>
         </ul>
+        <details class="template-brief">
+          <summary>ดูตัวอย่างบรีฟที่ปรับใช้ได้</summary>
+          <p>ตัวอย่างสำหรับ Content — เปลี่ยนข้อความในวงเล็บให้ครบ แล้วปรับเกณฑ์ตรวจให้เหมาะกับงาน</p>
+          <blockquote>ช่วยร่างโพสต์สำหรับ [กลุ่มผู้อ่าน] ลง [ช่องทาง] เรื่อง [สินค้า/กิจกรรม]<br>เป้าหมาย: [สิ่งที่อยากให้ผู้อ่านทำ]<br>ข้อเท็จจริงที่ยืนยันแล้ว: [รายละเอียด ราคา วันเวลา และสิ่งที่รวม]<br>ส่งมอบ: [จำนวนและรูปแบบชิ้นงาน] ให้ [ชื่อผู้ตรวจรับ] ตรวจ<br>เกณฑ์: ข้อมูลตรงบรีฟ มีหัวเรื่อง เนื้อหา และคำชวนทำต่อครบ ใช้เฉพาะข้อเท็จจริงที่ให้ไว้</blockquote>
+        </details>
         <div class="actions">
-          <a class="button secondary" href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces">ดูต้นแบบพื้นที่ทั้งหมด</a>
+          <a class="button secondary" href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/workspaces">ดูวิธีเริ่มแต่ละเทมเพลต</a>
           <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/tree/main/templates/prompts">เปิดคลังคำสั่งตัวอย่าง</a>
         </div>
       </div>
@@ -149,20 +184,22 @@
       <div class="frame">
         <div class="section-intro">
           <h2 id="install-title">ดาวน์โหลดและเปิดใช้บน Mac</h2>
-          <p>ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.4 สำหรับ Apple Silicon แล้วลองให้ Chief ออกแบบและสร้างทีมบอตจาก Direct Chat</p>
+          <p>ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.4 สำหรับ Apple Silicon แล้วลองให้ Chief ออกแบบและสร้างทีมบอตจาก Direct Chat วงเทมเพลตร่าง–ตรวจ–แก้ล่าสุดยังไม่รวมในแพ็กเกจนี้</p>
         </div>
         <div class="download-layout">
           <div>
-            <h3>Public repo ของ ClawDeck</h3>
-            <p><strong>BBM-Co-ORG/get-clawdeck</strong> เก็บเว็บ เดโม และต้นแบบสำหรับดาวน์โหลด ตัวแอปอยู่ใน repo แยก <strong>BBM-Co-ORG/clawdeck</strong> ที่ต้องได้รับสิทธิ์ก่อน สามารถดาวน์โหลดแอปรุ่น Preview ได้จาก GitHub Releases</p>
-            <div class="actions">
-              <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck">เปิด public repo</a>
-              <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/archive/refs/heads/main.zip">ดาวน์โหลดเว็บและต้นแบบ (ZIP)</a>
-            </div>
+            <h3>เลือกรุ่นให้ตรงกับงาน</h3>
+            <dl class="release-facts">
+              <div><dt>ดาวน์โหลดได้</dt><dd>Public Preview 0.1.0-dev.4 · <time datetime="2026-12-08">8 ธันวาคม 2026</time></dd></div>
+              <div><dt>เครื่องที่รองรับ</dt><dd>Mac ชิป Apple Silicon · macOS 13 ขึ้นไป</dd></div>
+              <div><dt>สิ่งที่ต้องเตรียม</dt><dd>thClaws แยกสำหรับรันบอต และโมเดลบนเครื่องหรือบัญชีผู้ให้บริการ</dd></div>
+              <div><dt>รุ่นพัฒนาล่าสุด</dt><dd>วงเทมเพลตร่าง–ตรวจ–แก้ ยังไม่รวมใน DMG นี้ และต้องได้รับสิทธิ์ทดลอง</dd></div>
+            </dl>
+            <div class="actions"><a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/releases">ประวัติรุ่นทั้งหมด</a><a class="text-link" href="#first-job">คู่มืองานแรกสำหรับ Preview</a></div>
           </div>
           <div>
             <h3>ClawDeck Preview สำหรับ Apple Silicon</h3>
-            <p>ใช้ Mac ชิป Apple Silicon และ macOS 13 ขึ้นไป DMG รวม Python แล้ว หากต้องการรันบอต ให้ติดตั้ง thClaws แยกไว้ใน <code>/Applications</code></p>
+            <p>DMG รวม Python แล้ว หากต้องการรันบอต ให้ติดตั้ง thClaws แยกไว้ใน <code>/Applications</code></p>
             <div class="actions">
               <a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/releases/download/v0.1.0-dev.4/ClawDeck-0.1.0-dev.4-Apple-Silicon.dmg">ดาวน์โหลด ClawDeck (.dmg)</a>
               <a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/releases/tag/v0.1.0-dev.4">รายละเอียดรุ่นและ SHA-256</a>
@@ -176,7 +213,7 @@
               <li>เปิด DMG แล้วลาก <strong>ClawDeck Preview</strong> เข้า Applications ถ้าอัปเกรด ให้ปิดแอปรุ่นเดิมก่อนแทนที่</li>
               <li>เปิดแอปจาก Applications แล้วสร้างบัญชี Owner ครั้งแรก แอปจะเปิดเบราว์เซอร์ที่พอร์ต <code>18801</code></li>
             </ol>
-            <p>Preview เซ็นแบบ ad hoc และยังไม่ผ่าน notarization จึงอาจเปิดไม่ได้ตามการตั้งค่าของ macOS</p>
+            <p>Preview เซ็นแบบ ad hoc และยังไม่ผ่าน notarization จึงอาจเปิดไม่ได้ตามการตั้งค่าของ macOS ดู <a href="#help-install">คำแนะนำเมื่อเปิดแอปไม่ได้</a></p>
           </div>
           <div id="runtime">
             <h3>ตั้งค่า thClaws และโมเดล</h3>
@@ -192,6 +229,27 @@
       </div>
     </section>
 
+    <section id="help" class="frame section help" aria-labelledby="help-title">
+      <div class="section-intro"><h2 id="help-title">ศูนย์ช่วยเหลือ</h2><p>เริ่มจากอาการที่พบ หรือตรวจรุ่นที่ใช้ก่อนส่งรายงานปัญหา</p></div>
+      <div class="help-layout">
+        <div class="help-topics">
+          <details id="help-install"><summary>ดาวน์โหลดแล้วเปิดแอปไม่ได้</summary><p>ตรวจว่าเป็น Mac ชิป Apple Silicon และ macOS 13 ขึ้นไป ลากแอปเข้า Applications ก่อนเปิด หากอัปเกรดให้ปิด Preview เดิมก่อน รุ่นนี้ยังไม่ผ่าน notarization หาก macOS ปฏิเสธ ให้เก็บข้อความแจ้งเตือนและตรวจ <a href="https://github.com/BBM-Co-ORG/get-clawdeck/releases/tag/v0.1.0-dev.4">รายละเอียดรุ่นและ SHA-256</a> อย่าปิดระบบป้องกันทั้งเครื่องเพื่อทดลอง</p></details>
+          <details><summary>บอตไม่ตอบ หรือไม่พบโมเดล</summary><p>ตรวจว่าเริ่มพื้นที่ด้วย Power แล้ว ติดตั้ง thClaws ใน Applications และเลือกโมเดลให้บอตตัวที่กำลังคุย เปิด <strong>⋯ → ผู้ให้บริการและโมเดล</strong> โหลดรายการโมเดลใหม่ หากใช้บริการภายนอก ให้ตรวจบัญชี การเชื่อมต่อ และโควตากับผู้ให้บริการ ดู <a href="#runtime">วิธีตั้งโมเดล</a> แล้วลองข้อความสั้นในแชตบอตก่อนเริ่มงานหลายบทบาท</p></details>
+          <details><summary>ไม่เห็นปุ่มร่าง–ตรวจ–แก้ตามเทมเพลต</summary><p>Public Preview 0.1.0-dev.4 ยังไม่มีวงเทมเพลตล่าสุด ใช้ <a href="#first-job">วิธีส่งร่างให้ผู้ตรวจเอง</a> ได้ ส่วนผู้ได้รับสิทธิ์รุ่นพัฒนาให้ดู <a href="https://github.com/BBM-Co-ORG/get-clawdeck/blob/main/templates/workspaces/WORKFLOWS.md">คู่มือ Template Workflow</a> การนำเข้าทีมไม่ได้เริ่มวงงานโดยอัตโนมัติ</p></details>
+          <details><summary>Reviewer บอกว่าผ่านแล้ว ใช้ผลงานได้เลยหรือไม่</summary><p>ให้คนตรวจรับอีกขั้น ผลตรวจของบอตอาจพลาดได้ อ่านฉบับสุดท้าย ตรวจข้อมูลกับแหล่งอ้างอิง และยืนยันว่าไฟล์หรือร่างบน Board เป็นฉบับที่ต้องการ โดยเฉพาะราคา เงื่อนไข และชื่อผู้รับผิดชอบ</p></details>
+          <details><summary>ต้องมี API key และมีค่าใช้จ่ายอะไรบ้าง</summary><p>การเรียกโมเดลขึ้นกับทางเลือกที่ตั้งไว้ โมเดลบนเครื่องต้องเตรียมโปรแกรมและโมเดลให้พร้อม ส่วนบริการภายนอกอาจต้องใช้บัญชีหรือ API key และคิดค่าบริการตามเงื่อนไขของผู้ให้บริการ การดาวน์โหลด Preview ไม่ได้รวมเครดิตโมเดล ตรวจค่าใช้จ่ายก่อนเริ่มวงงานหลายรอบ</p></details>
+          <details><summary>ข้อมูลจะถูกส่งออกจากเครื่องหรือไม่</summary><p>หากเลือกผู้ให้บริการโมเดลภายนอก ข้อความและบริบทที่ใช้ตอบจะถูกส่งไปยังบริการนั้น อย่าใส่ข้อมูลลับในงานตัวอย่าง ตรวจการตั้งค่าผู้ให้บริการและเครื่องมือก่อนใช้ข้อมูลลูกค้า การเปิดแอปบนเครื่องไม่ได้แปลว่าทุกส่วนทำงานออฟไลน์</p></details>
+          <details><summary>ใช้ Windows, Mac Intel หรือ Hermes ได้หรือยัง</summary><p>แพ็กเกจที่เปิดให้ดาวน์โหลดเป็น Mac Apple Silicon เท่านั้น ยังไม่มีแพ็กเกจ Windows หรือ Mac Intel ในหน้านี้ การเชื่อมต่อ Hermes ยังอยู่ระหว่างทดลองและไม่มีตัวเลือกให้ใช้ในหน้าแอป</p></details>
+        </div>
+        <aside class="report-help" aria-labelledby="report-title">
+          <h3 id="report-title">ยังติดอยู่? แจ้งปัญหาให้ทำซ้ำได้</h3>
+          <p>ระบุรุ่น ClawDeck, รุ่น macOS และชิป, ขั้นตอนก่อนเกิดปัญหา, ผลที่คาดหวัง และข้อความผิดพลาด แนบภาพที่ปิดข้อมูลส่วนตัวแล้ว</p>
+          <p>GitHub Issues เป็นพื้นที่สาธารณะและต้องใช้บัญชี GitHub ไม่ควรแนบ API key รหัสผ่าน บรีฟลูกค้า หรือประวัติแชตทั้งชุด</p>
+          <div class="actions"><a class="button secondary" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?template=bug_report.yml">แจ้งปัญหาบน GitHub</a><a class="text-link" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues">ดูปัญหาที่มีผู้แจ้งแล้ว</a></div>
+        </aside>
+      </div>
+    </section>
+
     <section id="credits" class="frame section credits" aria-labelledby="credits-title">
       <h2 id="credits-title">ClawDeck ทำงานร่วมกับ thClaws</h2>
       <div>
@@ -204,11 +262,11 @@
     <section id="pilot" class="pilot" aria-labelledby="pilot-title">
       <div class="frame pilot-inner">
         <div>
-          <h2 id="pilot-title">เริ่มจากงานแรกของทีมคุณ</h2>
-          <p>ทดลองใช้บน Mac แล้วบอกเราว่างานไหนที่คุณอยากให้ทีมบอตช่วยทำ</p>
+          <h2 id="pilot-title">ช่วยพัฒนา ClawDeck จากงานของคุณ</h2>
+          <p>มีงานที่อยากให้ทีมบอตช่วย หรือมีขั้นตอนที่ยังติดขัด? ส่งข้อเสนอแนะด้วยโจทย์สมมติเพื่อช่วยปรับรุ่นถัดไป</p>
         </div>
         <div>
-          <a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?title=ClawDeck%20pilot">ส่งข้อเสนอแนะ</a>
+          <a class="button" href="https://github.com/BBM-Co-ORG/get-clawdeck/issues/new?template=feature_request.yml">ส่งข้อเสนอแนะ</a>
           <p class="fine-print">GitHub Issue เป็นพื้นที่สาธารณะ ใช้โจทย์ตัวอย่างและเว้นข้อมูลส่วนตัวหรือข้อมูลลูกค้า</p>
         </div>
       </div>
@@ -216,7 +274,7 @@
   </main>
   <footer class="frame site-footer">
     <strong>ClawDeck Preview</strong>
-    <div><a href="#guide">คู่มือภาษาไทย</a><a href="#install">ติดตั้ง</a><a href="https://github.com/BBM-Co-ORG/get-clawdeck">Public repo</a><a rel="license" href="https://github.com/BBM-Co-ORG/get-clawdeck/blob/main/LICENSE">Apache License 2.0</a></div>
+    <div><a href="#first-job">เริ่มงานแรก</a><a href="#guide">คู่มือ</a><a href="#help">ช่วยเหลือ</a><a href="#install">ดาวน์โหลด</a><a href="https://github.com/BBM-Co-ORG/get-clawdeck">Public repo</a><a rel="license" href="https://github.com/BBM-Co-ORG/get-clawdeck/blob/main/LICENSE">Apache License 2.0</a></div>
   </footer>
 </body>
 </html>

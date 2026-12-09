@@ -1,0 +1,41 @@
+name: แจ้งปัญหา ClawDeck
+description: บอกอาการและขั้นตอนที่ทำให้เกิดปัญหา โดยไม่เปิดเผยข้อมูลลับ
+title: "[ปัญหา] "
+body:
+  - type: markdown
+    attributes:
+      value: "รายงานนี้เป็นสาธารณะ ห้ามแนบ API key รหัสผ่าน ข้อมูลลูกค้า หรือประวัติแชตทั้งชุด ตรวจและปิดข้อมูลในภาพก่อนแนบ"
+  - type: input
+    id: version
+    attributes:
+      label: รุ่น ClawDeck
+      placeholder: เช่น Public Preview 0.1.0-dev.4
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS และชิป
+      placeholder: เช่น macOS 15 / Apple M3
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ขั้นตอนที่ทำให้เกิดปัญหา
+      description: ใช้โจทย์สมมติที่ผู้อื่นลองทำตามได้
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: ผลที่คาดหวัง
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: ผลจริงและข้อความผิดพลาด
+      description: แนบภาพที่ปิดข้อมูลส่วนตัวแล้วได้
+    validations:
+      required: true
