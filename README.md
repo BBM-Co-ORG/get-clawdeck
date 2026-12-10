@@ -25,9 +25,25 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 
 ## Runtime และความพร้อมใช้งาน
 
-ClawDeck รุ่นทดลองเริ่มบน Mac และยังไม่ได้ทดสอบบน Windows แพ็กเกจ Preview รวม Python แล้ว ส่วนการรันจากซอร์สต้องใช้ Python 3.10 ขึ้นไป การรันบอตใช้ thClaws 0.159.0 และ Ollama พร้อมโมเดลหรือ OpenCode Go ที่ตั้งค่าแล้ว การเชื่อมต่อ Hermes อยู่ระหว่างทดลองและยังไม่มีตัวเลือกในหน้าแอป
+Public Preview รุ่นแรกของ ClawDeck เริ่มให้ทดลองบน Mac และยังไม่ได้ทดสอบบน Windows แพ็กเกจ Preview รวม Python แล้ว ส่วนการรันจากซอร์สต้องใช้ Python 3.10 ขึ้นไป การรันบอตใช้ thClaws 0.159.0 และ Ollama พร้อมโมเดลหรือ OpenCode Go ที่ตั้งค่าแล้ว การเชื่อมต่อ Hermes อยู่ระหว่างทดลองและยังไม่มีตัวเลือกในหน้าแอป
 
-[thClaws](https://thclaws.ai/) คือ runtime โอเพนซอร์สสำหรับรันบอตและเครื่องมือ ClawDeck เพิ่มพื้นที่จัดทีมและตรวจรับงาน ขอบคุณทีม thClaws และผู้ร่วมพัฒนาที่สร้างรากฐานให้เราต่อยอด [ซอร์สและผู้ร่วมพัฒนา](https://github.com/thClaws/thClaws)
+## Built on Open Shoulders — Architecture Story & Credits
+
+ClawDeck เริ่มจากคำถามของเจ้าของงานและทีมเล็ก: เมื่อมีผู้ช่วย AI หลายตัว จะจัดบทบาท คุยร่วมกัน และตามงานกับไฟล์ในที่เดียวได้อย่างไร? เราจึงสร้างพื้นที่เชื่อมแชต กลุ่มทำงาน บอร์ด และไฟล์อ้างอิงเข้าด้วยกัน วงร่าง–ตรวจ–แก้เป็นหนึ่งในรูปแบบการทำงานร่วมกันที่เลือกใช้ได้
+
+สิ่งที่เราพัฒนาคือชั้นการจัดทีมและตรวจรับงาน ส่วนการรันบอต เครื่องมือ และโมเดลเกิดขึ้นได้จากผลงานของโครงการและผู้ให้บริการต่อไปนี้ เราขอบคุณผู้สร้างและผู้ร่วมพัฒนาที่ทำให้ ClawDeck ต่อยอดได้:
+
+| ชั้น | โครงการ / ผู้สร้าง | หน้าที่ใน ClawDeck |
+| :--- | :--- | :--- |
+| การจัดทีมและตรวจรับ | ClawDeck | บรีฟ บทบาท Working Groups วงร่าง–ตรวจ–แก้ บอร์ด ประวัติ และไฟล์อ้างอิง โดยคนยังเป็นผู้รับงาน |
+| Agent runtime — ติดตั้งแยก | [thClaws](https://thclaws.ai/) · [ซอร์สและผู้ร่วมพัฒนา](https://github.com/thClaws/thClaws) | รัน workspace บอตและเครื่องมือ ผ่าน Supervisor และ Agent HTTP API ในเส้นทางหลักของ Preview |
+| โมเดลบนเครื่อง — ทางเลือก | [Ollama](https://ollama.com/) · [model library](https://ollama.com/library) | รันโมเดลที่ผู้ใช้ติดตั้ง โมเดลแต่ละตัวมีผู้สร้างและสัญญาอนุญาตของตนเอง |
+| บริการและข้อมูลในเครื่อง | [Python / PSF](https://www.python.org/) · [SQLite](https://www.sqlite.org/about.html) · [Astral python-build-standalone](https://github.com/astral-sh/python-build-standalone) | บริการในเครื่องและฐานข้อมูล แพ็กเกจ Preview รวม Python แล้ว |
+| การแสดงผลและตัวอักษร | [markdown-it](https://github.com/markdown-it/markdown-it) · [Anuphan](https://github.com/cadsondemak/Anuphan) · [Manrope](https://github.com/googlefonts/manrope) · [Noto Sans Thai](https://github.com/notofonts/thai) | Markdown ในแอปและฟอนต์ที่ใช้ในแอป/เว็บไซต์ พร้อมไฟล์สัญญาอนุญาตของแต่ละชุด |
+
+ClawDeck ไม่ได้สร้างโมเดล AI เอง และการรันแอปบนเครื่องไม่ได้แปลว่าทุกขั้นตอนออฟไลน์ หากเลือก API ภายนอก ข้อความและบริบทจะถูกส่งไปยังบริการนั้น รุ่น Preview ไม่รวมเครดิตโมเดล ชื่อโครงการข้างต้นเป็นเครดิตของเทคโนโลยี ไม่ได้หมายถึงการรับรองหรือความร่วมมืออย่างเป็นทางการ
+
+[อ่านเรื่องราวและเครดิตบนเว็บ](https://bbm-co-org.github.io/getClawDeck/credits.html) · [NOTICE: หน้าที่ แหล่งต้นทาง และสัญญาอนุญาต](NOTICE)
 
 ที่เก็บนี้ใช้เผยแพร่เว็บไซต์ เดโม และต้นแบบ หากแจ้งปัญหาผ่าน [GitHub Issues](https://github.com/BBM-Co-ORG/getClawDeck/issues) ให้ใช้ข้อมูลตัวอย่างเพราะเป็นพื้นที่สาธารณะ
 

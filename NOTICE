@@ -1,0 +1,65 @@
+ClawDeck — Third-party acknowledgments
+======================================
+
+ClawDeck brings role-based AI assistants, chat, working groups, work tracking,
+versioned files, and bounded collaboration workflows into a shared work hub. It does not create or
+claim ownership of the agent runtime, AI models, APIs, or libraries below.
+ClawDeck's own licensing is described in LICENSE. Third-party components
+retain their own licenses, copyright notices, trademarks, and terms.
+
+This is an acknowledgment of principal components in the app, Public Preview,
+and public website, not an exhaustive software bill of materials. Refer to
+the notices shipped with each exact package for bundled/transitive components.
+
+1. Agent runtime — separately installed
+--------------------------------------
+thClaws — https://thclaws.ai/ — https://github.com/thClaws/thClaws
+The current Preview's primary bot/tool runtime. ClawDeck connects through
+Supervisor and Agent HTTP APIs. Thanks to the thClaws team and contributors.
+See the upstream repository's license files for its licensing terms.
+
+2. Model runtimes and services — user configured
+------------------------------------------------
+Ollama — https://github.com/ollama/ollama (MIT)
+Optional local model runtime. Model weights are not included in this public
+repository; each model retains its own model card and license.
+ClawDeck does not include model-service credit or claim authorship of models.
+Using an external API sends the relevant request/context to that service.
+
+3. App platform and bundled Python
+----------------------------------
+Python — Python Software Foundation — https://www.python.org/
+Python licensing: https://docs.python.org/3/license.html
+SQLite — public domain — https://www.sqlite.org/copyright.html
+python-build-standalone — Astral and contributors
+https://github.com/astral-sh/python-build-standalone (MPL-2.0)
+The Preview bundles a Python distribution produced by this project. Python
+and its bundled libraries have their own license notices as well.
+
+4. App rendering library
+------------------------
+markdown-it — https://github.com/markdown-it/markdown-it
+MIT License. Copyright (c) 2014 Vitaly Puzrin, Alex Kocharin.
+Used in the app's chat rendering. The vendored library carries its license.
+The public marketing website does not load this library.
+
+5. Website fonts — included with their license texts
+----------------------------------------------------
+Anuphan — The Anuphan Project Authors / Cadson Demak
+https://github.com/cadsondemak/Anuphan
+SIL Open Font License 1.1: assets/fonts/anuphan-OFL.txt
+Manrope — The Manrope Project Authors
+https://github.com/googlefonts/manrope
+SIL Open Font License 1.1: assets/fonts/manrope-OFL.txt
+Noto Sans Thai — The Noto Project Authors
+https://github.com/notofonts/thai
+SIL Open Font License 1.1: assets/fonts/notosansthai-OFL.txt
+
+6. Development and verification tools
+-------------------------------------
+Chrome — https://www.google.com/chrome/
+Playwright — https://playwright.dev/ (Apache-2.0)
+Used for UI verification; not model subscriptions required by end users.
+
+Recognition does not imply sponsorship, partnership, or endorsement.
+Third-party names and trademarks belong to their respective owners.

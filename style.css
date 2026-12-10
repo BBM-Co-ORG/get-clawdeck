@@ -12,12 +12,12 @@
 }
 
 :root {
-  --ink: #092c4c;
-  --muted: #496078;
-  --link: #006384;
+  --ink: #0b3041;
+  --muted: #48616c;
+  --link: #006c81;
   --paper: #fff;
-  --tray: #f0faff;
-  --line: #cfe3ef;
+  --tray: #eff7f9;
+  --line: #cfdee3;
   --cyan: #00bfff;
   --orange: #ff7800;
   --pink: #ff0099;
@@ -70,7 +70,7 @@ code { font-size: .92em; }
 }
 .header-inner { min-height: 76px; }
 .brand { display: block; flex-shrink: 0; }
-.brand img { display: block; width: 64px; height: auto; }
+.brand img { display: block; width: 44px; height: 44px; border-radius: 12px; }
 nav, .site-footer div { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
 nav a { font-size: 14px; font-weight: 650; text-decoration: none; padding-block: 9px; }
 nav a:hover, .site-footer a:hover { color: var(--link); text-decoration: underline; }
@@ -332,3 +332,5 @@ nav a[aria-current="page"] { color: var(--link); text-decoration: underline; }
 
 .resource-subtitle { font-size: clamp(19px, 1.8vw, 23px); font-weight: 750; letter-spacing: normal; }
 @media (max-width: 620px) { .download-layout > div:last-child { order: -1; } }
+
+header nav a,footer a{min-height:44px;display:inline-flex;align-items:center}

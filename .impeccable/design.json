@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T04:18:09.796858+00:00",
+  "title": "Design System: ClawDeck Website",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Working Teal",
+        "tonalRamp": [
+          "oklch(15% .02 215)",
+          "oklch(27% .04 215)",
+          "oklch(39% .06 215)",
+          "oklch(51% .08 215)",
+          "oklch(63% .07 215)",
+          "oklch(75% .05 215)",
+          "oklch(87% .025 215)",
+          "oklch(95% .008 215)"
+        ]
+      },
+      "blue-deep": {
+        "role": "primary",
+        "displayName": "Deep Teal",
+        "tonalRamp": [
+          "oklch(15% .02 215)",
+          "oklch(27% .04 215)",
+          "oklch(39% .06 215)",
+          "oklch(51% .08 215)",
+          "oklch(63% .07 215)",
+          "oklch(75% .05 215)",
+          "oklch(87% .025 215)",
+          "oklch(95% .008 215)"
+        ]
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "Warm Handoff",
+        "tonalRamp": [
+          "oklch(15% .02 65)",
+          "oklch(27% .04 65)",
+          "oklch(39% .06 65)",
+          "oklch(51% .08 65)",
+          "oklch(63% .07 65)",
+          "oklch(75% .05 65)",
+          "oklch(87% .025 65)",
+          "oklch(95% .008 65)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "tonalRamp": [
+          "oklch(15% .02 230)",
+          "oklch(27% .04 230)",
+          "oklch(39% .06 230)",
+          "oklch(51% .08 230)",
+          "oklch(63% .07 230)",
+          "oklch(75% .05 230)",
+          "oklch(87% .025 230)",
+          "oklch(95% .008 230)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% .02 220)",
+          "oklch(27% .04 220)",
+          "oklch(39% .06 220)",
+          "oklch(51% .08 220)",
+          "oklch(63% .07 220)",
+          "oklch(75% .05 220)",
+          "oklch(87% .025 220)",
+          "oklch(95% .008 220)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% .02 220)",
+          "oklch(27% .04 220)",
+          "oklch(39% .06 220)",
+          "oklch(51% .08 220)",
+          "oklch(63% .07 220)",
+          "oklch(75% .05 220)",
+          "oklch(87% .025 220)",
+          "oklch(95% .008 220)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "tonalRamp": [
+          "oklch(15% .02 220)",
+          "oklch(27% .04 220)",
+          "oklch(39% .06 220)",
+          "oklch(51% .08 220)",
+          "oklch(63% .07 220)",
+          "oklch(75% .05 220)",
+          "oklch(87% .025 220)",
+          "oklch(95% .008 220)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% .02 220)",
+          "oklch(27% .04 220)",
+          "oklch(39% .06 220)",
+          "oklch(51% .08 220)",
+          "oklch(63% .07 220)",
+          "oklch(75% .05 220)",
+          "oklch(87% .025 220)",
+          "oklch(95% .008 220)"
+        ]
+      },
+      "opening-ice": {
+        "role": "neutral",
+        "displayName": "Opening Ice",
+        "tonalRamp": [
+          "oklch(15% .02 220)",
+          "oklch(27% .04 220)",
+          "oklch(39% .06 220)",
+          "oklch(51% .08 220)",
+          "oklch(63% .07 220)",
+          "oklch(75% .05 220)",
+          "oklch(87% .025 220)",
+          "oklch(95% .008 220)"
+        ]
+      },
+      "role-ice": {
+        "role": "neutral",
+        "displayName": "Role Ice",
+        "tonalRamp": [
+          "oklch(15% .02 215)",
+          "oklch(27% .04 215)",
+          "oklch(39% .06 215)",
+          "oklch(51% .08 215)",
+          "oklch(63% .07 215)",
+          "oklch(75% .05 215)",
+          "oklch(87% .025 215)",
+          "oklch(95% .008 215)"
+        ]
+      },
+      "selected-ice": {
+        "role": "neutral",
+        "displayName": "Selected Ice",
+        "tonalRamp": [
+          "oklch(15% .02 215)",
+          "oklch(27% .04 215)",
+          "oklch(39% .06 215)",
+          "oklch(51% .08 215)",
+          "oklch(63% .07 215)",
+          "oklch(75% .05 215)",
+          "oklch(87% .025 215)",
+          "oklch(95% .008 215)"
+        ]
+      },
+      "review-paper": {
+        "role": "neutral",
+        "displayName": "Review Paper",
+        "tonalRamp": [
+          "oklch(15% .02 65)",
+          "oklch(27% .04 65)",
+          "oklch(39% .06 65)",
+          "oklch(51% .08 65)",
+          "oklch(63% .07 65)",
+          "oklch(75% .05 65)",
+          "oklch(87% .025 65)",
+          "oklch(95% .008 65)"
+        ]
+      },
+      "review-ink": {
+        "role": "neutral",
+        "displayName": "Review Ink",
+        "tonalRamp": [
+          "oklch(15% .02 65)",
+          "oklch(27% .04 65)",
+          "oklch(39% .06 65)",
+          "oklch(51% .08 65)",
+          "oklch(63% .07 65)",
+          "oklch(75% .05 65)",
+          "oklch(87% .025 65)",
+          "oklch(95% .008 65)"
+        ]
+      },
+      "handoff-orange": {
+        "role": "secondary",
+        "displayName": "Handoff Orange",
+        "tonalRamp": [
+          "oklch(15% .02 45)",
+          "oklch(27% .04 45)",
+          "oklch(39% .06 45)",
+          "oklch(51% .08 45)",
+          "oklch(63% .07 45)",
+          "oklch(75% .05 45)",
+          "oklch(87% .025 45)",
+          "oklch(95% .008 45)"
+        ]
+      },
+      "mark-teal": {
+        "role": "primary",
+        "displayName": "Mark Teal",
+        "tonalRamp": [
+          "oklch(15% .02 215)",
+          "oklch(27% .04 215)",
+          "oklch(39% .06 215)",
+          "oklch(51% .08 215)",
+          "oklch(63% .07 215)",
+          "oklch(75% .05 215)",
+          "oklch(87% .025 215)",
+          "oklch(95% .008 215)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Owner outcome",
+        "purpose": "Principal plain-Thai outcome heading."
+      },
+      "body": {
+        "displayName": "Reading text",
+        "purpose": "Concrete mixed-language explanation."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "sheet-change",
+        "value": "240ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "One explicit stage change; disabled for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1600px"
+      },
+      {
+        "name": "navigation",
+        "value": "1100px"
+      },
+      {
+        "name": "inherited-tablet",
+        "value": "1000px"
+      },
+      {
+        "name": "owner-mobile",
+        "value": "760px"
+      },
+      {
+        "name": "inherited-mobile",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "ดูตัวอย่างทีมทำงาน",
+      "kind": "button",
+      "description": "Main proof action or warm action variant.",
+      "html": "<a class=\"ds-primary\" href=\"#example\">ดูตัวอย่างทีมทำงาน</a>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;padding:12px 20px;min-height:48px;border-radius:8px;font:750 16px/1.75 Manrope,Anuphan,sans-serif;text-decoration:none;background:var(--ink,#0b3041);color:#fff}.ds-primary:hover{background:var(--blue,#006c81)}.ds-primary:focus-visible{outline:3px solid #bb4f1d;outline-offset:5px}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "ลอง Public Preview",
+      "kind": "button",
+      "description": "Main proof action or warm action variant.",
+      "html": "<a class=\"ds-warm\" href=\"#example\">ลอง Public Preview</a>",
+      "css": ".ds-warm{display:inline-flex;align-items:center;padding:12px 20px;min-height:48px;border-radius:8px;font:750 16px/1.75 Manrope,Anuphan,sans-serif;text-decoration:none;background:var(--yellow,#ffe1bd);color:var(--ink,#0b3041)}.ds-warm:hover{background:#fff4ac}.ds-warm:focus-visible{outline:3px solid #bb4f1d;outline-offset:5px}",
+      "refersTo": "button-warm"
+    },
+    {
+      "name": "Stage selector",
+      "kind": "button",
+      "description": "Selected stage has a border and explicit pressed state.",
+      "html": "<button class=\"ds-stage\" aria-pressed=\"true\">ฉบับแก้ไข</button>",
+      "css": ".ds-stage{font:650 14px/1.75 Manrope,Anuphan,sans-serif;min-height:44px;padding:8px 12px;border:1px solid #bfd8df;border-radius:7px;background:#ddf0f3;color:var(--ink,#0b3041);cursor:pointer}.ds-stage:hover{background:var(--wash,#eff7f9)}.ds-stage:focus-visible{outline:3px solid #bb4f1d;outline-offset:5px}",
+      "refersTo": "stage-selected"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Visible wrapping links and a native resource disclosure.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"เมนูหลัก\"><a href=\"#features\">ทำอะไรได้บ้าง</a><details><summary>คู่มือและข้อมูล</summary><a href=\"#credits\">เรื่องราวและเครดิต</a></details></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font:650 14px/1.75 Manrope,Anuphan,sans-serif;color:var(--ink,#0b3041)}.ds-nav a,.ds-nav summary{display:inline-flex;align-items:center;min-height:44px;padding:10px 0;text-decoration:none;cursor:pointer}.ds-nav a:hover{color:var(--blue,#006c81)}.ds-nav a:focus-visible,.ds-nav summary:focus-visible{outline:3px solid #bb4f1d;outline-offset:5px}"
+    },
+    {
+      "name": "Working paper",
+      "kind": "card",
+      "description": "Readable complete artifact with explicit illustrative provenance.",
+      "html": "<article class=\"ds-paper\"><p class=\"ds-status\">ตัวอย่างประกอบ · รอคุณตรวจรับ</p><h2>ฉบับที่พร้อมให้คุณอ่าน</h2><p>บรีฟเดียวกัน ผ่านการร่าง ตรวจ และแก้ไข</p></article>",
+      "css": ".ds-paper{background:#fff;color:var(--ink,#0b3041);padding:26px 26px 24px;font:400 15px/1.8 Manrope,Anuphan,sans-serif}.ds-paper h2{font:650 27px/1.35 Anuphan,Manrope,sans-serif;margin:0}.ds-status{font-size:13px;color:var(--muted,#48616c);margin:0 0 18px}.ds-paper p{max-width:70ch}",
+      "refersTo": "deliverable"
+    },
+    {
+      "name": "Review note",
+      "kind": "custom",
+      "description": "Warm textual explanation of the caught error, not a quality guarantee.",
+      "html": "<aside class=\"ds-note\"><strong>ผู้ตรวจพบจุดที่ต้องแก้</strong><p>แก้ข้อมูลให้ตรงกับบรีฟ ก่อนส่งให้คุณตรวจรับ</p></aside>",
+      "css": ".ds-note{padding:14px 16px;border-radius:8px;background:#fff4e7;color:#704020;font:400 13px/1.7 Manrope,Anuphan,sans-serif}.ds-note p{margin:5px 0 0}.ds-note strong{font-weight:700}",
+      "refersTo": "review-note"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Shared Workbench",
+    "overview": "A calm working space: ice-blue surfaces hold navy text, teal connects the shared work, and warm orange identifies a handoff or review detail. The geometric handoff mark gives the website a compact identity; the full mascot remains a legible editorial origin asset.\n\nThe system records the effective cascade in home.css for the homepage and credits page. It merges the authorized owner-first revision with the incumbent accessibility, product-truth and resource-coverage principles. Installed-app identity and legacy resource-page styling are outside this visual system. Thai copy leads with the owner's outcome in plain language, then supplies concrete proof and the next action. Mac describes the first available Public Preview, not the product's permanent platform boundary.",
+    "keyCharacteristics": [
+      "Ice-blue working surfaces and navy reading text.",
+      "Readable Thai hierarchy with concrete owner outcomes.",
+      "A corrected deliverable and reversible explicit stage selection.",
+      "Flat surfaces, restrained borders and warm review details."
+    ],
+    "rules": [
+      {
+        "name": "The Reading Surface Rule",
+        "body": "Keep reviewed content on white paper and use ice and teal to connect its surrounding work context.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plain Outcome Rule",
+        "body": "Lead with what the owner can understand or decide, then show the mechanism and its evidence.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Separate surfaces with color, dividers and spacing before adding elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the geometric handoff mark for the website and reserve the full mascot lockup for the origin story.",
+      "Do keep illustrative examples labeled and human acceptance separate from bot review.",
+      "Do retain resource routes, upstream credit and Preview limits at their relevant decisions.",
+      "Do preserve visible keyboard focus, explicit stage state and reduced-motion support.",
+      "Do describe Mac as the first available Preview rather than a product boundary."
+    ],
+    "donts": [
+      "Don't treat this website system as an installed-app identity change.",
+      "Don't restore obsolete cobalt/citron tokens from earlier CSS declarations.",
+      "Don't invent customer proof, guaranteed quality or unsupported platform packages.",
+      "Don't use default shadows to separate these flat surfaces."
+    ],
+    "productEmphasis": "AI team work hub: chat, roles, shared working groups, files and progress. Revision loop is a secondary example, not the hero or product definition."
+  }
+}
