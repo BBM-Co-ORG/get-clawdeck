@@ -69,18 +69,8 @@ code { font-size: .92em; }
   gap: 24px;
 }
 .header-inner { min-height: 76px; }
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  flex-shrink: 0;
-  font-size: 25px;
-  line-height: 1;
-  font-weight: 800;
-  letter-spacing: -.04em;
-  text-decoration: none;
-}
-.brand svg { flex: none; }
+.brand { display: block; flex-shrink: 0; }
+.brand img { display: block; width: 64px; height: auto; }
 nav, .site-footer div { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
 nav a { font-size: 14px; font-weight: 650; text-decoration: none; padding-block: 9px; }
 nav a:hover, .site-footer a:hover { color: var(--link); text-decoration: underline; }
