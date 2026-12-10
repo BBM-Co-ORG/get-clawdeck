@@ -128,7 +128,7 @@ The effective palette is cool and readable, with warm review details. Frontmatte
 
 ## Typography
 
-**Display Font:** Anuphan with Manrope and sans-serif fallbacks.  
+**Display Font:** Anuphan with Manrope and sans-serif fallbacks.
 **Body Font:** Manrope with Anuphan and sans-serif fallbacks.
 
 Warm Thai headings and restrained Latin text support quick comprehension. Variable heading weight is intentional. Plain Thai explains the owner outcome before setup or orchestration terminology.

@@ -20,7 +20,7 @@ Lead with organizing multiple AI assistants into a working team and connecting c
 
 ## Operating Context
 
-Five templates; Working Groups; Bots; versioned Project Library; Board. First available Public Preview dev.6 is for Mac Apple Silicon/macOS 13+, Python included, thClaws installed separately, configured local Ollama or OpenCode Go. Preview is ad hoc signed and not notarized. Hermes adapter is experimental and unavailable as a selectable UI flow.
+Five templates; Working Groups; Bots; versioned Project Library; Board. First available Public Preview dev.7 is for Mac Apple Silicon/macOS 13+, Python included, thClaws installed separately, configured local Ollama or OpenCode Go. Preview is ad hoc signed and not notarized. Hermes adapter is experimental and unavailable as a selectable UI flow.
 
 ## Capabilities and Constraints
 
