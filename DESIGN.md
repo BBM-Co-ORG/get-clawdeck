@@ -200,3 +200,7 @@ Owned application screenshots and the proof video have 8px corners; captions rem
 ## Product emphasis correction
 
 The homepage leads with organizing AI assistants into a team: direct chat, roles, working groups, shared files and work tracking. Its first viewport uses an actual application screenshot with a clearly labeled demonstration origin. Draft/review/revision is an optional, lower-page example, available through a native details disclosure; it must not again become the product definition or the dominant hero. Keep Mac wording limited to first Public Preview availability. Public acknowledgments omit OpenCode Go and Swift/macOS at the user's request; setup documentation can still state actual runtime/provider requirements.
+
+## Approved logo correction
+
+Use the original full mascot-and-wordmark PNG intact, on an explicit white header/footer ground. Header width96px desktop /82px mobile; natural aspect ratio, no crop, no square app-icon enclosure and no duplicate typed wordmark. The user rejected the geometric replacement; it is removed. Existing app/DMG branding remains unchanged.

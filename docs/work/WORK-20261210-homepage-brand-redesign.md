@@ -64,3 +64,9 @@ Focused fresh reviewer disposition ship for broad positioning and credit removal
 ## Publication authorized
 
 User approved publication. Fresh origin/main contained 7ff5749 Mac-first platform explanation and e53dc0a Public Preview dev.7 download update; integrated both, preserving new homepage composition, broader product definition and canonical dev.7 links. Release v0.1.0-dev.7 and uploaded Apple Silicon DMG confirmed through GitHub release API. Reviewed main integration checkout was clean. Publication checks and live observation recorded below after deployment; earlier local-only statements describe their dated stages.
+
+## Restore approved mascot on white
+
+User requested restoration of original mascot on a white background after publication07fe818. Replaced header/footer symbols across seven pages with the intact original mascot+wordmark PNG, explicit white background,96px desktop82px mobile; no duplicated text or cropped image. Website favicon uses the same mascot asset. Removed unused geometric replacement SVG. App and DMG are unchanged. Validation and deployment result follow.
+
+Mascot verification PASS: seven-page static HTML/local links/assets; whitespace check; isolated Chrome desktop and390px mobile visual inspection with original image aspect ratio, white header,82px mobile logo and no horizontal overflow. Previous homepage publication07fe818 was observed live; this correction replaces the website mark only.
