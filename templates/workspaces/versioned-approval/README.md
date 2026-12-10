@@ -17,7 +17,7 @@
 
 เปิด New workspace เลือกต้นแบบนี้ แล้วเลือกทีมและบริบท หรือทีมพร้อมตัวอย่างงาน ชื่อเมนูในแอปรุ่นเก่าอาจเป็น Start from an example / บอตและบริบทเท่านั้น / ชุดเต็ม
 
-[ดูข้อมูลต้นแบบ](template.json) · [ดาวน์โหลด JSON](https://raw.githubusercontent.com/BBM-Co-ORG/get-clawdeck/main/templates/workspaces/versioned-approval/template.json)
+[ดูข้อมูลต้นแบบ](template.json) · [ดาวน์โหลด JSON](https://raw.githubusercontent.com/BBM-Co-ORG/getClawDeck/main/templates/workspaces/versioned-approval/template.json)
 
 ## คำสั่งตัวอย่าง
 

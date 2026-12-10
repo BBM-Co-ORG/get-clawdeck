@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: รุ่น ClawDeck
-      placeholder: เช่น Public Preview 0.1.0-dev.5
+      placeholder: เช่น Public Preview 0.1.0-dev.6
     validations:
       required: true
   - type: input
