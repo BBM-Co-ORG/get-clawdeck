@@ -15,6 +15,12 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 - [คลังคำสั่งตัวอย่าง](templates/prompts/) ใช้คัดลอกไปส่งให้บอตที่คุณมีอยู่แล้ว
 - [เดโมการตรวจรับไฟล์](https://bbm-co-org.github.io/getClawDeck/#demo) บันทึกจาก UI รุ่น `998c269` ใช้ไฟล์และข้อมูล QA สมมติ
 
+## ให้ AI ช่วย setup และปรับคำสั่ง · รุ่นพัฒนา
+
+[คู่มือ setup ด้วย AI พร้อมภาพ](https://bbm-co-org.github.io/getClawDeck/setup.html) อธิบายการใช้ Codex CLI / model `default` ผ่าน login ในเครื่อง: เลือกต้นแบบ → ตอบคำถาม 1–3 ข้อ → ตรวจแก้ Workspace Instructions และ Soul/Instructions ของบอตครบทีม → บันทึก รวมถึงการปรับคำสั่งพื้นที่/บอตเดิมด้วย diff เลือกรับเป็นรายส่วนและประวัติรุ่น
+
+ทดสอบครบขั้นตอนผ่าน UI ด้วย Codex จริงและข้อมูลสมมติแล้ววันที่ 12 ธันวาคม 2026; Codex และ Claude Code ผ่านการเขียน/ปรับคำสั่งด้วย login จริงด้วย ฟีเจอร์นี้ยังไม่รวมใน DMG Public Preview dev.7 ที่ดาวน์โหลดอยู่ ดู [บันทึกสถานะและขอบเขตผลทดสอบ](docs/work/WORK-20261212-assistant-setup-site.md) ซอร์สแอปอยู่ใน repo สำหรับผู้ได้รับสิทธิ์ทดลอง การตั้งค่า provider/model ผูกกับ workspace ไม่เปลี่ยนโมเดลทำงานของบอต
+
 ## ดาวน์โหลดและติดตั้ง
 
 - **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/getClawDeck/archive/refs/heads/main.zip)
