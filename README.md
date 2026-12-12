@@ -15,16 +15,22 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 - [คลังคำสั่งตัวอย่าง](templates/prompts/) ใช้คัดลอกไปส่งให้บอตที่คุณมีอยู่แล้ว
 - [เดโมการตรวจรับไฟล์](https://bbm-co-org.github.io/getClawDeck/#demo) บันทึกจาก UI รุ่น `998c269` ใช้ไฟล์และข้อมูล QA สมมติ
 
-## ให้ AI ช่วย setup และปรับคำสั่ง · Public Preview dev.8
+## ให้ AI ช่วย setup และปรับคำสั่ง · Public Preview dev.23
 
 [คู่มือ setup ด้วย AI พร้อมภาพ](https://bbm-co-org.github.io/getClawDeck/setup.html) อธิบายการใช้ Codex CLI / model `default` ผ่าน login ในเครื่อง: เลือกต้นแบบ → ตอบคำถาม 1–3 ข้อ → ตรวจแก้ Workspace Instructions และ Soul/Instructions ของบอตครบทีม → บันทึก รวมถึงการปรับคำสั่งพื้นที่/บอตเดิมด้วย diff เลือกรับเป็นรายส่วนและประวัติรุ่น
 
-ทดสอบครบขั้นตอนผ่าน UI ด้วย Codex จริงและข้อมูลสมมติแล้ววันที่ 12 ธันวาคม 2026; Codex และ Claude Code ผ่านการเขียน/ปรับคำสั่งด้วย login จริงด้วย ฟีเจอร์นี้รวมใน DMG Public Preview dev.8 แล้ว ดู [บันทึกสถานะและขอบเขตผลทดสอบ](docs/work/WORK-20261212-assistant-setup-site.md) ซอร์สแอปอยู่ใน repo สำหรับผู้ได้รับสิทธิ์ทดลอง การตั้งค่า provider/model ผูกกับ workspace ไม่เปลี่ยนโมเดลทำงานของบอต
+ทดสอบครบขั้นตอนผ่าน UI ด้วย Codex จริงและข้อมูลสมมติแล้ววันที่ 12 ธันวาคม 2026; Codex และ Claude Code ผ่านการเขียน/ปรับคำสั่งด้วย login จริงด้วย ฟีเจอร์นี้รวมใน DMG Public Preview dev.23 แล้ว ดู [บันทึกสถานะและขอบเขตผลทดสอบ](docs/work/WORK-20261212-unified-preview-dev23.md) ซอร์สแอปอยู่ใน repo สำหรับผู้ได้รับสิทธิ์ทดลอง การตั้งค่า provider/model ผูกกับ workspace ไม่เปลี่ยนโมเดลทำงานของบอต
+
+## รุ่นรวมฐานสถาปัตยกรรม dev.23
+
+รุ่นนี้รวมทั้ง ancestry จาก `codex/assistant-preview-deploy` และ main ที่เผยแพร่ public dev.8 แล้ว ครอบคลุม Agent Services/การทำงานต่อของ Chief, policy และขอบเขต Instructions, delegated tools พร้อมหลักฐาน, การตรวจรับฉบับปัจจุบัน, วันที่จากระบบ, คิวข้อความ/ยกเลิกก่อนเริ่ม/Stop/recovery, แนบไฟล์ข้อความได้สูงสุด 4 ไฟล์ และหน้าผลลัพธ์ที่แยกข้อมูลเทคนิคให้อ่านง่าย คงตัวช่วย setup/แก้คำสั่งและ API/CLI ไว้ครบ
+
+เลข dev.23 ต่อจากทั้ง public dev.8 และ local experimental dev.22 การรวมนี้ไม่ได้เพิ่ม parallel native sessions, private-chat migration หรือแก้ข้อค้นพบ native lease/history-durability ที่ยังเป็นงานค้าง ดู [บันทึกขอบเขตรุ่นรวม](docs/work/WORK-20261212-unified-preview-dev23.md)
 
 ## ดาวน์โหลดและติดตั้ง
 
 - **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/getClawDeck/archive/refs/heads/main.zip)
-- **แอป ClawDeck Public Preview 0.1.0-dev.8** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.8/ClawDeck-0.1.0-dev.8-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.8) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
+- **แอป ClawDeck Public Preview 0.1.0-dev.23** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.23/ClawDeck-0.1.0-dev.23-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.23) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
 - **thClaws** ใช้รันบอตและเครื่องมือ ดาวน์โหลด [thClaws 0.159.0 Universal สำหรับ macOS](https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg) และติดตั้งใน `/Applications`
 
 [ดูขั้นตอนติดตั้งและตั้งค่าโมเดล](https://bbm-co-org.github.io/getClawDeck/download.html)

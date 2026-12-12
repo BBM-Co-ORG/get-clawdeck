@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2fbff">
-  <meta name="description" content="ใช้ Codex CLI ช่วยถามข้อมูล ร่าง Workspace Instructions, Soul และ Instructions แล้วตรวจแก้ก่อนสร้างพื้นที่ ใน Public Preview dev.8">
+  <meta name="description" content="ใช้ Codex CLI ช่วยถามข้อมูล ร่าง Workspace Instructions, Soul และ Instructions แล้วตรวจแก้ก่อนสร้างพื้นที่ ใน Public Preview dev.23">
   <meta property="og:title" content="ตั้งค่าทีมด้วย AI · ClawDeck">
-  <meta property="og:description" content="ใช้ Codex CLI ช่วยถามข้อมูล ร่าง Workspace Instructions, Soul และ Instructions แล้วตรวจแก้ก่อนสร้างพื้นที่ ใน Public Preview dev.8">
+  <meta property="og:description" content="ใช้ Codex CLI ช่วยถามข้อมูล ร่าง Workspace Instructions, Soul และ Instructions แล้วตรวจแก้ก่อนสร้างพื้นที่ ใน Public Preview dev.23">
   <meta property="og:image" content="https://bbm-co-org.github.io/getClawDeck/assets/screens/01-bots.webp">
   <title>ตั้งค่าทีมด้วย AI · ClawDeck</title>
   <link rel="icon" type="image/png" href="assets/brand/clawdeck-logo-transparent.png">
-  <link rel="stylesheet" href="style.css?v=dev8-20261212">
+  <link rel="stylesheet" href="style.css?v=dev23-20261212">
 </head>
 <body>
   <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
@@ -24,10 +24,10 @@
   <main id="main" class="resource-page">
     <div class="frame page-trail"><a href="index.html">หน้าแรก</a> / <a href="guide.html">คู่มือ</a> / ตั้งค่าทีมด้วย AI</div>
     <section class="frame section setup-guide" aria-labelledby="setup-title">
-      <p class="eyebrow">สำหรับเจ้าของพื้นที่ · Public Preview dev.8</p>
+      <p class="eyebrow">สำหรับเจ้าของพื้นที่ · Public Preview dev.23</p>
       <h1 class="page-title" id="setup-title">ตอบไม่กี่ข้อ<br>แล้วตรวจคำสั่งของทั้งทีม</h1>
       <p>เริ่มจากต้นแบบที่มีบทบาทพร้อมอยู่แล้ว ให้ AI ถามสิ่งที่ยังขาด แล้วร่างคำสั่งร่วมของพื้นที่ บุคลิก (Soul) และหน้าที่ (Instructions) ของบอตทุกตัวให้คุณตรวจและแก้ก่อนบันทึก</p>
-      <p class="setup-availability"><strong>สถานะ 12 ธันวาคม 2026:</strong> ตัวช่วย setup และแก้คำสั่งรวมใน <a href="download.html">DMG Public Preview dev.8</a> แล้ว ทดสอบเส้นทางนี้ด้วย Codex CLI ที่ล็อกอินจริงในรอบพัฒนาก่อนเผยแพร่ ผู้ใช้ต้องติดตั้ง CLI และตั้งค่าการเชื่อมต่อในพื้นที่ของตนเอง</p>
+      <p class="setup-availability"><strong>สถานะ 12 ธันวาคม 2026:</strong> รุ่นรวมฐาน Chief/คิวงานและตัวช่วย setup/แก้คำสั่งอยู่ใน <a href="download.html">DMG Public Preview dev.23</a> แล้ว ทดสอบเส้นทางนี้ด้วย Codex CLI ที่ล็อกอินจริงในรอบพัฒนาก่อนเผยแพร่ ผู้ใช้ต้องติดตั้ง CLI และตั้งค่าการเชื่อมต่อในพื้นที่ของตนเอง</p>
       <h2 class="resource-subtitle">ตั้งค่าก่อนเริ่ม</h2>
       <p>Owner เปิด <strong>จัดการพื้นที่ → การเชื่อมต่อ AI สำหรับตัวช่วย</strong> เลือก <strong>Codex CLI</strong> และโมเดล <code>default</code> แล้วบันทึก ต้องติดตั้ง CLI และล็อกอินบัญชีที่ใช้งานได้ในเครื่องก่อน การร่างใช้ quota/เครดิตตามบัญชีของ CLI ช่อง API key จะปิดเมื่อเลือก CLI การตั้งค่านี้เป็นของแต่ละพื้นที่และเปลี่ยนผู้ให้บริการได้</p>
       <ol class="setup-steps">
@@ -41,7 +41,7 @@
       <p>เปิด <strong>AI ช่วยเขียนคำสั่ง</strong> จากเมนูพื้นที่ หรือกด <strong>ให้ AI ช่วยเขียน</strong> ข้างช่องคำสั่ง สนทนาเพื่อกระชับข้อความ ลดคำสั่งซ้ำ หรือเพิ่มเกณฑ์ตรวจงาน ดูร่าง เหตุผล และส่วนที่เปลี่ยนก่อนเลือกรับเป็นรายส่วน มีประวัติรุ่นและการย้อนกลับให้ตรวจได้ ผลตรวจความสอดคล้องของ AI ยังต้องให้คนพิจารณา</p>
       <h2 class="resource-subtitle">สิ่งที่ทดสอบแล้ว</h2>
       <p>วันที่ 12 ธันวาคม 2026 ใช้ Codex CLI login จริงผ่านหน้าจอ: ถาม 3 ข้อในประมาณ 12 วินาที ร่างคำสั่งพื้นที่พร้อม Soul/Instructions ครบ Planner, Writer และ Editor ในประมาณ 42 วินาที แก้ทั้งสามประเภทก่อนบันทึก แล้วอ่านกลับตรงกับฉบับที่ตรวจ ข้อมูลต้นทางไม่เปลี่ยนและบอตใหม่ยังหยุดอยู่ ระยะเวลานี้เป็นผลของตัวอย่างเดียว</p>
-      <p>ทดสอบ Codex CLI และ Claude Code login จริงสำหรับเขียนและปรับคำสั่งด้วย ส่วน CLI อื่นและ direct API มีขอบเขตการตรวจต่างกัน ยังไม่ได้ยืนยัน model ID เบื้องหลัง การคิดเงิน หรือคุณภาพของทุกต้นแบบ ดู <a href="docs/work/WORK-20261212-assistant-setup-site.md">บันทึกการเผยแพร่และขอบเขตหลักฐาน</a></p>
+      <p>ทดสอบ Codex CLI และ Claude Code login จริงสำหรับเขียนและปรับคำสั่งด้วย ส่วน CLI อื่นและ direct API มีขอบเขตการตรวจต่างกัน ยังไม่ได้ยืนยัน model ID เบื้องหลัง การคิดเงิน หรือคุณภาพของทุกต้นแบบ ดู <a href="docs/work/WORK-20261212-unified-preview-dev23.md">บันทึกการเผยแพร่และขอบเขตหลักฐาน</a></p>
       <div class="actions"><a class="text-link" href="guide.html">กลับไปคู่มือ</a><a class="text-link" href="download.html">ดูรุ่นที่ดาวน์โหลดได้</a></div>
     </section>
   </main>
