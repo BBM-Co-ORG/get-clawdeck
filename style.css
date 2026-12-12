@@ -345,3 +345,6 @@ header nav a,footer a{min-height:44px;display:inline-flex;align-items:center}
 .setup-steps li+li{margin-block-start:28px}
 .setup-shot img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 .setup-shot figcaption{margin-block-start:10px;color:var(--muted);font-size:14px}
+
+.release-checksum{margin-block:20px;color:var(--muted)}
+.release-checksum code{overflow-wrap:anywhere;word-break:break-all}
